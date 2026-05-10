@@ -1,0 +1,1 @@
+Component({ properties: { steps: { type: Array, value: [{ dot: '①', label: '阅读' }, { dot: '②', label: '识字' }, { dot: '③', label: '闯关' }] }, activeStep: { type: Number, value: 0 } }, methods: { onStepTap(e) { this.triggerEvent('stepchange', { index: e.currentTarget.dataset.index }); } } });

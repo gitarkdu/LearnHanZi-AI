@@ -1,0 +1,57 @@
+<view class="page-container home">
+  <!-- 顶部信息栏 -->
+  <view class="home-header">
+    <view class="header-info">
+      <text class="app-title">爱宝贝 AI识字</text>
+      <text class="app-subtitle">六步AI识字法 · 快乐学汉字</text>
+    </view>
+    <view class="header-actions">
+      <view class="help-btn" bindtap="goToHelp"><text>❓</text></view>
+    </view>
+  </view>
+
+  <!-- 统计栏 -->
+  <view class="stats-section card">
+    <stats-bar items="{{statsItems}}" bind:itemtap="onStatsTap" />
+  </view>
+
+  <!-- 复习入口 -->
+  <view class="review-banner card" wx:if="{{reviewCount > 0}}" bindtap="goToReview">
+    <view class="review-egg">🥚</view>
+    <view class="review-info">
+      <text class="review-title">打打小怪兽</text>
+      <text class="review-desc">{{reviewCount}}个字待复习，点击开始</text>
+    </view>
+    <text class="review-arrow">→</text>
+  </view>
+
+  <!-- 识字测评入口 -->
+  <view class="assess-banner card" bindtap="goToAssess">
+    <view class="assess-icon">📊</view>
+    <view class="assess-info">
+      <text class="assess-title">识字测评</text>
+      <text class="assess-desc">测一测认识多少字，获取个性化推荐</text>
+    </view>
+    <text class="review-arrow">→</text>
+  </view>
+
+  <!-- 推荐绘本（2列3行网格） -->
+  <view class="home-recommend">
+    <view class="section-header">
+      <text class="section-title">📖 推荐绘本</text>
+      <text class="section-more" bindtap="goToStories">全部绘本 →</text>
+    </view>
+    <text class="recommend-desc" wx:if="{{recommendDesc}}">{{recommendDesc}}</text>
+    <!-- 加载中提示 -->
+    <view class="loading-state" wx:if="{{storiesLoading}}">
+      <text class="loading-icon">🔍</text>
+      <text class="loading-text">正在全力搜寻小主人喜欢的绘本......</text>
+    </view>
+    <view class="recommend-grid" wx:if="{{!storiesLoading}}">
+      <view class="recommend-item" wx:for="{{recommendStories}}" wx:key="id">
+        <story-card storyId="{{item.id}}" title="{{item.title}}" cover="{{item.cover}}" level="{{item.level}}" levelName="{{item.levelName}}" newCharCount="{{item.newCharsCount}}" totalChars="{{item.totalChars}}" readTime="{{item.readTime}}" status="{{item.status}}" statusLabel="{{item.statusLabel}}" charProgress="{{item.charProgress}}" bind:tap="onStoryTap" />
+      </view>
+    </view>
+  </view>
+</view>
+

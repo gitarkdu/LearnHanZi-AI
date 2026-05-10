@@ -1,0 +1,29 @@
+<view class="page-container help-page">
+  <!-- 顶部标题区 -->
+  <view class="help-header">
+    <text class="help-title">📖 使用帮助</text>
+    <text class="help-subtitle">快速上手「爱宝贝 AI识字」</text>
+  </view>
+
+  <!-- 帮助内容 -->
+  <view class="help-sections">
+    <view class="help-section" wx:for="{{sections}}" wx:key="title">
+      <view class="section-header" data-index="{{index}}" bindtap="toggleSection">
+        <text class="section-icon">{{item.icon}}</text>
+        <text class="section-title">{{item.title}}</text>
+        <text class="section-arrow {{expandedIndex === index ? 'expanded' : ''}}">›</text>
+      </view>
+      <view class="section-body" wx:if="{{expandedIndex === index}}">
+        <view class="section-item" wx:for="{{item.items}}" wx:for-item="sub" wx:key="text">
+          <text class="item-emoji">{{sub.emoji}}</text>
+          <text class="item-text">{{sub.text}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 底部提示 -->
+  <view class="help-footer">
+    <text class="footer-text">遇到问题？欢迎反馈，我们会持续优化 🙏</text>
+  </view>
+</view>

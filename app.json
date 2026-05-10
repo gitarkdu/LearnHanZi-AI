@@ -1,0 +1,59 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/stories/stories",
+    "pages/poems/poems",
+    "pages/polyphone/polyphone",
+    "pages/profile/profile",
+    "pages/assess/assess",
+    "pages/story-learn/story-learn",
+    "pages/poem-read/poem-read",
+    "pages/polyphone-learn/polyphone-learn",
+    "pages/profile-setup/profile-setup",
+    "pages/profile-edit/profile-edit",
+    "pages/review/review",
+    "pages/monster-collection/monster-collection",
+    "pages/known-chars/known-chars",
+    "pages/report/report",
+    "pages/help/help"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#FF6B6B",
+    "navigationBarTitleText": "爱宝贝 AI识字",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#FFF8F0",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#999999",
+    "selectedColor": "#FF6B6B",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/home/home",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/stories/stories",
+        "text": "绘本"
+      },
+      {
+        "pagePath": "pages/poems/poems",
+        "text": "古诗"
+      },
+      {
+        "pagePath": "pages/polyphone/polyphone",
+        "text": "多音字"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "我的"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

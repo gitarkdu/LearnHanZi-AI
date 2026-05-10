@@ -1,0 +1,135 @@
+/* ========== 成就头部 ========== */
+.achievement-header {
+  background: linear-gradient(135deg, #FF8C42, #FF6B35);
+  padding: 32rpx 24rpx 40rpx;
+  margin: -24rpx -24rpx 24rpx;
+}
+.achievement-card {
+  background: rgba(255,255,255,0.95);
+  border-radius: var(--radius-card, 20rpx);
+  padding: 32rpx 28rpx;
+  text-align: center;
+  box-shadow: 0 8rpx 24rpx rgba(0,0,0,0.1);
+}
+.achievement-badge {
+  display: inline-block;
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #FF6B35;
+  margin-bottom: 16rpx;
+}
+.achievement-main {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  margin-bottom: 12rpx;
+}
+.achievement-num {
+  font-size: 72rpx;
+  font-weight: bold;
+  color: var(--color-primary);
+  line-height: 1;
+}
+.achievement-unit {
+  font-size: 28rpx;
+  color: var(--color-text-secondary);
+  margin-left: 8rpx;
+}
+.achievement-desc {
+  font-size: 26rpx;
+  color: var(--color-text-secondary);
+}
+
+/* ========== 操作按钮 ========== */
+.action-row {
+  display: flex;
+  gap: 16rpx;
+  margin-bottom: 24rpx;
+}
+
+/* ========== 分隔线 ========== */
+.section-divider {
+  display: block;
+  text-align: center;
+  font-size: 26rpx;
+  color: var(--color-text-hint);
+  margin: 16rpx 0 24rpx;
+}
+
+/* ========== 拼音分组 ========== */
+.pinyin-group {
+  margin-bottom: 24rpx;
+}
+.pinyin-initial {
+  display: block;
+  font-size: 24rpx;
+  font-weight: bold;
+  color: var(--color-primary);
+  margin-bottom: 12rpx;
+  padding-left: 8rpx;
+}
+
+/* ========== 字格网格 ========== */
+.chars-grid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 8rpx;
+}
+.char-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8rpx 4rpx;
+  border-radius: 8rpx;
+  background: var(--color-card);
+  transition: all 0.2s ease;
+}
+.char-item:active {
+  transform: scale(0.92);
+  background: rgba(255,107,107,0.08);
+}
+.char-pinyin {
+  font-size: 18rpx;
+  color: var(--color-text-hint);
+  margin-bottom: 4rpx;
+}
+.char-text {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: var(--color-text);
+}
+
+/* ========== 空状态 ========== */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 80rpx 40rpx;
+}
+.empty-icon {
+  font-size: 80rpx;
+  margin-bottom: 24rpx;
+}
+.empty-text {
+  font-size: 30rpx;
+  color: var(--color-text-secondary);
+  margin-bottom: 12rpx;
+}
+.empty-hint {
+  font-size: 24rpx;
+  color: var(--color-text-hint);
+  text-align: center;
+  line-height: 1.6;
+}
+
+/* ========== 响应式 ========== */
+@media (min-width: 600px) {
+  .chars-grid { grid-template-columns: repeat(10, 1fr); gap: 12rpx; }
+  .char-text { font-size: 42rpx; }
+  .char-pinyin { font-size: 20rpx; }
+  .achievement-num { font-size: 80rpx; }
+}
+@media (min-width: 900px) {
+  .chars-grid { grid-template-columns: repeat(12, 1fr); gap: 16rpx; }
+  .char-text { font-size: 48rpx; }
+}

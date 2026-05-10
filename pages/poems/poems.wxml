@@ -1,0 +1,48 @@
+<view class="page-container poems">
+  <!-- 下拉选择 -->
+  <view class="dropdown-wrap">
+    <view class="dropdown-trigger" bindtap="toggleDropdown">
+      <text class="dropdown-label">年级</text>
+      <view class="dropdown-value">
+        <text>{{gradePickerRange[gradePickerIndex]}}</text>
+        <text class="dropdown-arrow {{showDropdown ? 'open' : ''}}">▼</text>
+      </view>
+    </view>
+    <view class="dropdown-mask" wx:if="{{showDropdown}}" bindtap="toggleDropdown"></view>
+    <view class="dropdown-list {{showDropdown ? 'show' : ''}}">
+      <view class="dropdown-item {{gradePickerIndex === index ? 'active' : ''}}"
+            wx:for="{{gradePickerRange}}" wx:key="index"
+            data-index="{{index}}" bindtap="onDropdownSelect">{{item}}</view>
+    </view>
+  </view>
+  <view class="poem-list">
+    <view class="poem-card card" style="border-left: 6rpx solid {{item.gradeColor}};" wx:for="{{filteredPoems}}" wx:key="id" bindtap="onPoemTap" data-id="{{item.id}}">
+      <view class="poem-card-header">
+        <view class="poem-title-area">
+          <text class="poem-title">{{item.title}}</text>
+          <text class="poem-author">{{item.dynasty}} · {{item.author}}</text>
+        </view>
+        <view class="poem-card-badges">
+          <text class="poem-type-tag tag" wx:if="{{item.type}}">{{item.type}}</text>
+          <text class="poem-status-tag tag {{item.status === '掌握' ? 'tag-mastered' : (item.status === '学过' ? 'tag-learned' : 'tag-unread')}}">{{item.status}}</text>
+        </view>
+      </view>
+      <view class="poem-preview"><text class="preview-text">{{item.contentLines[0]}}</text></view>
+      <view class="poem-card-footer">
+        <view class="poem-char-info">
+          <text class="poem-char-count">{{item.totalChars}}字</text>
+          <text class="poem-new-count" wx:if="{{item.newChars > 0}}">{{item.newChars}}新字</text>
+        </view>
+        <view class="poem-progress-mini" wx:if="{{item.totalChars > 0}}">
+          <view class="progress-bar-mini">
+            <view class="progress-fill-mini" style="width: {{item.charProgress}}%"></view>
+          </view>
+          <text class="progress-text">{{item.charProgress}}%</text>
+        </view>
+      </view>
+    </view>
+  </view>
+  <view class="empty-state" wx:if="{{filteredPoems.length === 0}}"><text class="empty-icon">🏮</text><text class="empty-text">暂无匹配的古诗</text></view>
+  <view class="safe-bottom"></view>
+</view>
+

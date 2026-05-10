@@ -1,0 +1,54 @@
+/* 下拉选择（与古诗页一致） */
+.dropdown-wrap { position: relative; z-index: 10; }
+.dropdown-trigger { display: flex; align-items: center; padding: 16rpx 0 24rpx; gap: 16rpx; }
+.dropdown-label { font-size: 28rpx; color: var(--color-text-secondary); flex-shrink: 0; }
+.dropdown-value { display: flex; align-items: center; gap: 8rpx; padding: 12rpx 24rpx; background: var(--color-card); border: 1rpx solid var(--color-border); border-radius: var(--radius-btn); font-size: 28rpx; color: var(--color-text); }
+.dropdown-arrow { font-size: 20rpx; color: var(--color-text-secondary); transition: transform 0.2s; }
+.dropdown-arrow.open { transform: rotate(180deg); }
+.dropdown-mask { position: fixed; top: 0; left: 0; right: 0; bottom: 0; z-index: 9; }
+.dropdown-list { position: absolute; top: 100%; left: 0; right: 0; background: var(--color-card); border: 1rpx solid var(--color-border); border-radius: 0 0 var(--radius-btn) var(--radius-btn); box-shadow: 0 8rpx 24rpx rgba(0,0,0,0.1); max-height: 0; overflow: hidden; transition: max-height 0.25s ease; z-index: 11; }
+.dropdown-list.show { max-height: 600rpx; overflow-y: auto; }
+.dropdown-item { padding: 20rpx 24rpx; font-size: 28rpx; color: var(--color-text); border-bottom: 1rpx solid var(--color-border); }
+.dropdown-item:last-child { border-bottom: none; }
+.dropdown-item.active { color: var(--color-primary); font-weight: bold; background: rgba(255,107,107,0.06); }
+
+/* 加载中提示 */
+.loading-state { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 120rpx 0; }
+.loading-icon { font-size: 80rpx; animation: searchPulse 1.5s ease-in-out infinite; }
+.loading-text { font-size: 28rpx; color: var(--color-text-secondary); margin-top: 24rpx; }
+@keyframes searchPulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.15); opacity: 0.7; }
+}
+
+/* 绘本列表 */
+.story-list { display: flex; flex-direction: column; gap: 20rpx; }
+
+/* 绘本卡片 - 横向布局 */
+.story-card { display: flex; background: var(--color-card); border-radius: var(--radius-card); overflow: hidden; box-shadow: 0 2rpx 12rpx rgba(0,0,0,0.06); }
+.story-cover { width: 200rpx; min-height: 200rpx; position: relative; flex-shrink: 0; }
+.cover-img { width: 100%; height: 100%; }
+.cover-placeholder { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 60rpx; background: #f5f5f5; }
+.cover-level { position: absolute; top: 12rpx; left: 12rpx; font-size: 20rpx; }
+.cover-status { position: absolute; top: 12rpx; right: 12rpx; width: 40rpx; height: 40rpx; border-radius: 50%; background: var(--color-success); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 22rpx; font-weight: bold; }
+.story-info { flex: 1; padding: 20rpx 24rpx; display: flex; flex-direction: column; justify-content: center; }
+.story-card-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8rpx; }
+.story-title-area { flex: 1; }
+.story-title { font-size: 32rpx; font-weight: bold; display: block; margin-bottom: 4rpx; }
+.story-theme { font-size: 22rpx; color: var(--color-text-secondary); }
+.story-card-badges { flex-shrink: 0; margin-left: 12rpx; }
+.story-status-tag { font-size: 20rpx; padding: 4rpx 12rpx; border-radius: 16rpx; }
+.tag-unread { background: #f0f0f0; color: var(--color-text-secondary); }
+.tag-mastered { background: rgba(0,184,148,0.15); color: var(--color-success); }
+
+/* 卡片底部 */
+.story-card-footer { display: flex; align-items: center; gap: 16rpx; }
+.story-char-info { display: flex; gap: 12rpx; }
+.story-char-count { font-size: 24rpx; color: var(--color-text-secondary); }
+.story-new-count { font-size: 24rpx; color: var(--color-primary); font-weight: bold; }
+.story-progress-mini { display: flex; align-items: center; gap: 8rpx; margin-left: auto; }
+.progress-bar-mini { flex: 1; height: 8rpx; background: #eee; border-radius: 4rpx; overflow: hidden; min-width: 80rpx; }
+.progress-fill-mini { height: 100%; background: var(--color-secondary); border-radius: 4rpx; transition: width 0.3s; }
+.progress-text { font-size: 22rpx; color: var(--color-text-secondary); min-width: 56rpx; text-align: right; }
+
+@media (min-width: 600px) { .story-cover { width: 240rpx; min-height: 240rpx; } }

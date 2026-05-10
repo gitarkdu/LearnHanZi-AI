@@ -1,0 +1,6 @@
+{
+  "usingComponents": { "custom-tab-bar": "/custom-tab-bar/index" },
+  "navigationBarTitleText": "多音字乐园",
+  "navigationBarBackgroundColor": "#FF6B6B",
+  "navigationBarTextStyle": "white"
+}

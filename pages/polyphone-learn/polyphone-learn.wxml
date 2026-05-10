@@ -1,0 +1,77 @@
+<view class="page-container">
+  <!-- 步骤导航 -->
+  <view class="step-nav" wx:if="{{story}}">
+    <view class="step-item {{activeStep === index ? 'active' : activeStep > index ? 'done' : ''}}"
+          wx:for="{{steps}}" wx:key="label">
+      <text class="step-dot">{{item.dot}}</text>
+      <text class="step-label">{{item.label}}</text>
+    </view>
+  </view>
+
+  <!-- Step 0: 阅读故事 -->
+  <view class="read-panel" wx:if="{{activeStep === 0 && story}}">
+    <view class="read-progress">第 {{currentPage + 1}} 页 / 共 {{story.pages.length}} 页</view>
+    <view class="read-text-area">
+      <text class="read-text">
+        <text wx:for="{{pageSegments}}" wx:key="index"
+              class="{{item.isPoly ? 'new-char' : ''}} {{highlightSegMap[index] ? 'highlight-seg' : ''}}"
+              data-char="{{item.text}}" data-pinyin="{{item.pinyin}}" bindtap="speakChar">{{item.text}}</text>
+      </text>
+      <view class="pinyin-hint" wx:if="{{pageSegments}}">
+        <text class="hint-item" wx:for="{{pageSegments}}" wx:for-item="pc" wx:if="{{pc.isPoly}}" wx:key="index">
+          {{pc.text}}({{pc.pinyin}})
+        </text>
+      </view>
+    </view>
+    <view class="read-nav">
+      <view class="btn btn-sm {{currentPage === 0 ? 'disabled' : ''}}" bindtap="prevPage">← 上页</view>
+      <view class="btn btn-primary btn-sm" bindtap="speakPage">🔊 朗读</view>
+      <view class="btn btn-primary btn-sm" bindtap="nextPage">{{currentPage === story.pages.length - 1 ? '去学读音' : '下一页 →'}}</view>
+    </view>
+  </view>
+
+  <!-- Step 1: 读音卡片 -->
+  <view class="cards-panel" wx:if="{{activeStep === 1 && story}}">
+    <view class="cards-title">📖 本册多音字（点击卡片朗读）</view>
+    <view class="reading-card card" wx:for="{{story.polyChars}}" wx:key="char" wx:for-index="idx">
+      <view class="card-char">{{item.char}}</view>
+      <view class="readings">
+        <view class="reading-item" wx:for="{{item.readings}}" wx:for-item="r" wx:key="pinyin" wx:for-index="ridx"
+              data-idx="{{idx}}" data-ridx="{{ridx}}" bindtap="speakReadingCard">
+          <text class="reading-pinyin">{{r.pinyin}}</text>
+          <text class="reading-meaning">{{r.meaning}}</text>
+          <text class="reading-words">组词：{{r.words[0]}}、{{r.words[1]}}</text>
+          <text class="reading-example">例句：{{r.example}}</text>
+        </view>
+      </view>
+    </view>
+    <view class="btn btn-primary btn-block" style="margin-top: 32rpx;" bindtap="goToQuiz">记住啦！去闯关</view>
+  </view>
+
+  <!-- Step 2: 辨音闯关 -->
+  <view class="quiz-panel" wx:if="{{activeStep === 2 && story}}">
+    <view wx:if="{{!showQuizResult && currentQuiz}}">
+      <view class="quiz-progress">第{{quizIndex + 1}}/{{story.quiz.length}}题 · 得分{{quizScore}}</view>
+      <view class="quiz-question" bindtap="speakQuizQuestion">
+        <text class="quiz-sentence">
+          <text class="sentence-before">{{currentQuiz.sentenceBefore}}</text><text class="target-char-in-sentence">{{currentQuiz.targetChar}}</text><text class="sentence-after">{{currentQuiz.sentenceAfter}}</text>
+        </text>
+      </view>
+      <view class="quiz-options">
+        <view class="quiz-option {{item.selected ? (item.correct ? 'correct' : 'wrong') : ''}}"
+              wx:for="{{currentQuiz.options}}" wx:key="text"
+              data-index="{{index}}" bindtap="onQuizAnswer">
+          <text class="option-text">{{item.text}}</text>
+        </view>
+      </view>
+      <view class="quiz-next" wx:if="{{quizAnswered}}">
+        <view class="btn btn-primary btn-block" bindtap="nextQuiz">{{quizIndex < story.quiz.length - 1 ? '下一题' : '查看结果'}}</view>
+      </view>
+    </view>
+    <view class="quiz-result" wx:if="{{showQuizResult}}">
+      <text class="result-score">{{quizScore}}/{{story.quiz.length}}</text>
+      <text class="result-text">{{quizScore >= story.quiz.length * 0.8 ? '太棒了！多音字全掌握了！' : quizScore >= story.quiz.length * 0.5 ? '不错哦，再练练就更好了！' : '加油！多读几遍故事吧！'}}</text>
+      <view class="btn btn-primary btn-block" bindtap="goBack">返回列表</view>
+    </view>
+  </view>
+</view>

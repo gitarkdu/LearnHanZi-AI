@@ -1,0 +1,28 @@
+<view class="report-page">
+  <view wx:if="{{loading}}" class="loading-wrap">
+    <text class="loading-text">正在生成报告...</text>
+  </view>
+
+  <!-- 竖屏canvas（1200x1600坐标） -->
+  <canvas canvas-id="reportCanvasV" class="report-canvas {{reportReady && !isLandscape ? '' : 'canvas-hidden'}}" style="width:1200px;height:1600px;"></canvas>
+  <!-- 横屏canvas（1600x1200坐标） -->
+  <canvas canvas-id="reportCanvasH" class="report-canvas {{reportReady && isLandscape ? '' : 'canvas-hidden'}}" style="width:1600px;height:1200px;"></canvas>
+
+  <!-- 方向选择 -->
+  <view wx:if="{{!loading && reportReady}}" class="orient-bar">
+    <view class="orient-btn {{!isLandscape ? 'orient-active' : ''}}" bindtap="switchPortrait">
+      <text class="orient-icon">📱</text>
+      <text>竖屏</text>
+    </view>
+    <view class="orient-btn {{isLandscape ? 'orient-active' : ''}}" bindtap="switchLandscape">
+      <text class="orient-icon">🖥️</text>
+      <text>横屏</text>
+    </view>
+  </view>
+
+  <!-- 操作按钮 -->
+  <view wx:if="{{!loading && reportReady}}" class="action-bar">
+    <button class="btn-save" bindtap="saveToAlbum">保存到相册</button>
+    <button class="btn-share" open-type="share">分享给好友</button>
+  </view>
+</view>

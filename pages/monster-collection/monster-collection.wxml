@@ -1,0 +1,8 @@
+<view class="page-container monster-collection">
+  <view class="collection-header"><text class="collection-title">📖 怪兽图鉴</text><text class="collection-count">已收集 {{collectedCount}} / {{totalCount}}</text></view>
+  <view class="monster-grid">
+    <view class="monster-card {{item.collected ? 'collected' : 'locked'}}" wx:for="{{monsters}}" wx:key="name"><text class="monster-icon">{{item.collected ? item.icon : '❓'}}</text><text class="monster-name">{{item.collected ? item.name : '???'}}</text><text class="monster-date" wx:if="{{item.collected}}">{{item.date}}</text></view>
+  </view>
+  <view class="empty-state" wx:if="{{collectedCount === 0}}"><text class="empty-icon">🥚</text><text class="empty-text">还没有收集到怪兽哦，快去复习吧！</text></view>
+  <view class="safe-bottom"></view>
+</view>

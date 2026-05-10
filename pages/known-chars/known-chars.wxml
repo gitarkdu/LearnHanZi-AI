@@ -1,0 +1,45 @@
+<view class="page-container known-chars">
+
+  <!-- 顶部成就卡片 -->
+  <view class="achievement-header">
+    <view class="achievement-card">
+      <view class="achievement-badge">识字成就</view>
+      <view class="achievement-main">
+        <text class="achievement-num">{{totalKnown}}</text>
+        <text class="achievement-unit">/ {{totalAll}} 字</text>
+      </view>
+      <text class="achievement-desc">已掌握全部汉字的 {{percentText}}</text>
+    </view>
+  </view>
+
+  <!-- 操作按钮 -->
+  <view class="action-row">
+    <view class="btn btn-primary btn-sm" bindtap="onShareAppMessage" style="flex:1;">分享成就</view>
+  </view>
+
+  <!-- 已认识的字列表 -->
+  <view class="chars-section" wx:if="{{pinyinGroups.length > 0}}">
+    <text class="section-divider">—— 已认识的字 ——</text>
+
+    <view class="pinyin-group" wx:for="{{pinyinGroups}}" wx:key="initial">
+      <text class="pinyin-initial">{{item.initial}}</text>
+      <view class="chars-grid">
+        <view class="char-item"
+              wx:for="{{item.chars}}" wx:for-item="c" wx:key="char"
+              data-char="{{c.char}}" data-pinyin="{{c.pinyin}}" data-grade="{{c.gradeLabel}}"
+              bindtap="onCharTap">
+          <text class="char-pinyin">{{c.pinyin}}</text>
+          <text class="char-text">{{c.char}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 空状态 -->
+  <view class="empty-state" wx:if="{{pinyinGroups.length === 0}}">
+    <text class="empty-icon">📖</text>
+    <text class="empty-text">还没有测评数据</text>
+    <text class="empty-hint">完成识字测评后，这里会展示所有已认识的字</text>
+  </view>
+
+</view>

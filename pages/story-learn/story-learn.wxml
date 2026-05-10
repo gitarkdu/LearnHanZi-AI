@@ -1,0 +1,115 @@
+<view class="page-container story-learn">
+  <page-header title="{{story.title}}" bind:back="goBack" wx:if="{{activeStep === 3}}">
+    <view slot="right"><text class="fav-btn" bindtap="toggleFav">{{isFav ? '★' : '☆'}}</text></view>
+  </page-header>
+  <learn-steps steps="{{steps}}" activeStep="{{activeStep}}" bind:stepchange="onStepChange" />
+
+  <!-- 阅读面板 -->
+  <view class="panel" wx:if="{{activeStep === 0}}">
+    <view class="read-progress">第 {{currentPage + 1}} 页 / 共 {{story.pages.length}} 页</view>
+    <view class="read-illustration" wx:if="{{story.pages[currentPage].imageUrl}}">
+      <image class="illustration-img" src="{{story.pages[currentPage].imageUrl}}" mode="aspectFill" bindtap="previewImage" />
+    </view>
+    <view class="read-illustration" wx:else>
+      <view class="illustration-placeholder">
+        <text class="placeholder-icon">📖</text>
+        <text class="placeholder-text">{{story.pages[currentPage].text}}</text>
+      </view>
+    </view>
+    <view class="read-text-area">
+      <view class="read-text">
+        <text wx:for="{{pageChars}}" wx:key="char" wx:for-index="idx"
+              class="text-char {{item.isKnown ? 'known-char' : ''}} {{item.isNew ? 'new-char' : ''}} {{item.isExt ? 'char-ext' : ''}} {{highlightStart <= idx && idx < highlightEnd ? 'highlight-char' : ''}}"
+              data-char="{{item.char}}"
+              data-index="{{idx}}"
+              bindtap="onCharTap"
+              bindlongpress="onCharLongPress">{{item.char}}</text>
+      </view>
+    </view>
+    <view class="read-nav">
+      <view class="btn btn-sm {{currentPage === 0 ? 'disabled' : ''}}" bindtap="prevPage">← 上页</view>
+      <view class="btn btn-primary btn-sm" bindtap="speakPage">🔊 朗读</view>
+      <view class="btn btn-primary btn-sm" bindtap="nextPage">{{currentPage === story.pages.length - 1 ? '完成 ✓' : '下一页 →'}}</view>
+    </view>
+  </view>
+
+  <!-- 识字面板 -->
+  <view class="panel" wx:if="{{activeStep === 1}}">
+    <view class="recognize-header">
+      <text class="recognize-title">本课生字（共{{realNewChars.length}}个）</text>
+    </view>
+    <view class="char-cards-grid">
+      <view class="char-card-wrapper" wx:for="{{realNewChars}}" wx:key="index">
+        <char-card char="{{item}}" pinyin="{{charPinyin[item] || ''}}" words="{{charWords[item] || []}}" flipped="{{currentCharIndex === index}}" bind:flip="onCharFlip" />
+      </view>
+    </view>
+    <view class="btn btn-primary btn-block" style="margin-top:24rpx;" bindtap="goToQuiz">记住啦！去闯关 →</view>
+  </view>
+
+  <!-- 闯关面板 -->
+  <view class="panel" wx:if="{{activeStep === 2}}">
+    <view class="quiz-header">
+      <text class="quiz-title">找字大闯关</text>
+      <text class="quiz-progress">第 {{quizIndex + 1}} / {{quizQuestions.length}} 题</text>
+    </view>
+    <view class="quiz-progress-bar">
+      <view class="progress-bar">
+        <view class="progress-fill" style="width: {{quizProgress}}%"></view>
+      </view>
+    </view>
+    <view class="quiz-question" wx:if="{{currentQuiz && !showQuizResult}}">
+      <text class="quiz-label">🧩 找一找</text>
+      <text class="quiz-prompt" bindtap="speakQuizPrompt">🔊 {{currentQuiz.prompt}}</text>
+      <view class="quiz-options">
+        <view class="quiz-option {{item.selected ? (item.correct ? 'correct' : 'wrong') : ''}}"
+              wx:for="{{currentQuiz.options}}" wx:key="text"
+              data-index="{{index}}" bindtap="onQuizAnswer">
+          <text class="option-text">{{item.text}}</text>
+        </view>
+      </view>
+    </view>
+    <view class="quiz-result" wx:if="{{showQuizResult}}">
+      <text class="result-icon">{{quizScore >= quizQuestions.length * 0.8 ? '🎉' : (quizScore >= quizQuestions.length * 0.5 ? '💪' : '📖')}}</text>
+      <text class="result-title">{{quizScore >= quizQuestions.length * 0.8 ? '太棒了！' : (quizScore >= quizQuestions.length * 0.5 ? '加油！' : '继续加油！')}}</text>
+      <text class="result-stars">获得 {{quizScore}} / {{quizQuestions.length}} 题正确</text>
+      <view class="result-actions">
+        <view class="btn btn-secondary" bindtap="retryQuiz">再闯一次</view>
+        <view class="btn btn-primary" bindtap="goBack">返回列表</view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 字详情弹窗 -->
+  <view class="char-detail-mask" wx:if="{{showCharDetail}}" bindtap="closeCharDetail">
+    <view class="char-detail-panel" catchtap="">
+      <view class="char-detail-header">
+        <text class="char-detail-char">{{charDetailInfo.char}}</text>
+      </view>
+      <view class="char-detail-body">
+        <view class="char-detail-row">
+          <text class="char-detail-label">拼音</text>
+          <text class="char-detail-value">{{charDetailInfo.pinyin}}</text>
+        </view>
+        <view class="char-detail-row">
+          <text class="char-detail-label">笔画</text>
+          <text class="char-detail-value">{{charDetailInfo.strokes}}</text>
+        </view>
+        <view class="char-detail-row" wx:if="{{charDetailInfo.grade}}">
+          <text class="char-detail-label">出自</text>
+          <text class="char-detail-value">{{charDetailInfo.grade}}</text>
+        </view>
+        <view wx:if="{{charDetailInfo.words.length > 0}}" class="char-detail-words">
+          <text class="char-detail-label">组词</text>
+          <view class="char-detail-words-list">
+            <text wx:for="{{charDetailInfo.words}}" wx:key="index" class="word-tag">{{item}}</text>
+          </view>
+        </view>
+      </view>
+      <view class="char-detail-close">
+        <text class="char-detail-close-text">关闭</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="safe-bottom"></view>
+</view>

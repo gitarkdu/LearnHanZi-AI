@@ -1,0 +1,6 @@
+.page-header { display: flex; align-items: center; justify-content: space-between; padding: 20rpx 0; margin-bottom: var(--spacing-element); }
+.header-left { display: flex; align-items: center; padding: 8rpx 16rpx; }
+.back-icon { font-size: 36rpx; color: var(--color-text); margin-right: 4rpx; }
+.back-text { font-size: var(--font-size-body); color: var(--color-text-secondary); }
+.header-title { font-size: var(--font-size-title); font-weight: bold; color: var(--color-text); position: absolute; left: 50%; transform: translateX(-50%); }
+.header-right { min-width: 120rpx; display: flex; justify-content: flex-end; }

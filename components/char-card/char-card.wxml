@@ -1,0 +1,12 @@
+<view class="char-card {{flipped ? 'flipped' : ''}}" bindtap="onFlip">
+  <view class="card-front">
+    <view class="char-pinyin" wx:if="{{pinyin}}">{{pinyin}}</view>
+    <view class="char-text">{{char}}</view>
+  </view>
+  <view class="card-back">
+    <view class="char-text">{{char}}</view>
+    <view class="char-words">
+      <text class="word-item" wx:for="{{words}}" wx:key="index">{{item}}</text>
+    </view>
+  </view>
+</view>

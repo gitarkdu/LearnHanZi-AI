@@ -1,0 +1,67 @@
+<view class="page-container profile">
+  <view class="profile-hero" style="background: linear-gradient(135deg, {{heroBgColor1}}, {{heroBgColor2}});">
+    <view class="hero-top">
+      <view class="hero-avatar">{{profile.avatar || '👦'}}</view>
+      <view class="hero-info"><text class="hero-name">{{profile.nickname || '宝宝'}}</text><text class="hero-meta">{{ageText}} · 加油学习中 📚</text></view>
+      <view class="hero-actions"><text class="hero-btn" bindtap="goToEdit">✏️</text></view>
+    </view>
+    <view class="hero-stats">
+      <view class="hero-number">
+        <text class="hero-big-num">{{stats.knownChars || 0}}</text>
+        <text class="hero-num-label">识字量</text>
+      </view>
+      <view class="hero-rank-cards">
+        <view class="rank-card"><text class="rank-icon">🚀</text><text class="rank-text">超越同龄 <text class="rank-pct">{{peerPercentile}}%</text> 的小朋友</text></view>
+        <view class="rank-card"><text class="rank-icon">🏅</text><text class="rank-text">全国排名前 <text class="rank-pct">{{natRank}}%</text></text></view>
+      </view>
+    </view>
+  </view>
+  <view class="stats-section card"><stats-bar items="{{statsItems2}}" /></view>
+
+  <!-- 识字等级 + 同龄对比 -->
+  <view class="insight-row">
+    <view class="insight-card level-card">
+      <view class="level-badge" style="background:{{levelColor}};">
+        <text class="level-badge-text">{{levelGrade}}</text>
+        <text class="level-badge-emoji">{{levelEmoji}}</text>
+      </view>
+      <text class="level-title">{{levelTitle}}</text>
+      <text class="level-desc">{{levelDesc}}</text>
+      <view class="level-tags">
+        <text class="level-tag" wx:for="{{levelTags}}" wx:key="*this" style="background:{{item.bg}};color:{{item.color}};">{{item.text}}</text>
+      </view>
+    </view>
+    <view class="insight-card peer-card">
+      <text class="peer-title">同龄识字力对比</text>
+      <view class="peer-bar-row" wx:for="{{peerBars}}" wx:key="name">
+        <text class="peer-icon">{{item.icon}}</text>
+        <view class="peer-bar-info">
+          <text class="peer-bar-name">{{item.name}}</text>
+          <view class="peer-bar-track"><view class="peer-bar-fill" style="width:{{item.pct}}%;background:{{item.color}};"></view></view>
+        </view>
+        <text class="peer-bar-val" style="color:{{item.color}};">{{item.value}}字</text>
+      </view>
+      <view class="peer-summary">
+        <text class="peer-summary-text">识字量 <text class="peer-summary-bold">{{stats.knownChars}}字</text>，{{peerSummary}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="section card">
+    <text class="section-title">📈 小学识字进度</text>
+    <view class="progress-card">
+      <view class="progress-bar"><view class="progress-fill" style="width: {{progressPercent}}%"></view></view>
+      <text class="progress-text">{{stats.knownChars}} / {{totalChars}} 字 <text class="view-chars-link" bindtap="goToKnownChars">查看清单 →</text></text>
+      <view class="grade-progress-list">
+        <view class="grade-item {{item.isExtra ? 'grade-item-extra' : ''}}" wx:for="{{gradeProgress}}" wx:key="grade"><text class="grade-name">{{item.grade}}</text><view class="progress-bar small"><view class="progress-fill {{item.isExtra ? 'progress-fill-extra' : ''}}" style="width: {{item.percent}}%"></view></view><text class="grade-count">{{item.known}}/{{item.total}}</text></view>
+      </view>
+    </view>
+    <view class="report-link-row" bindtap="goReport"><text class="report-link-text">📊 导出评测报告</text><text class="report-link-arrow">→</text></view>
+  </view>
+  <view class="section card">
+    <text class="section-title">🏆 勋章墙</text>
+    <view class="medals-grid"><view class="medal-item {{item.earned ? 'earned' : 'locked'}}" wx:for="{{medals}}" wx:key="name"><text class="medal-icon">{{item.earned ? item.icon : '🔒'}}</text><text class="medal-name">{{item.name}}</text></view></view>
+  </view>
+  <view class="btn btn-primary btn-block profile-study-btn" bindtap="goStudy">📚 我要去学习</view>
+  <view class="safe-bottom"></view>
+</view>

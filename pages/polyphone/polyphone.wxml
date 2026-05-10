@@ -1,0 +1,37 @@
+<view class="page-container">
+  <!-- 顶部 -->
+  <view class="section-header">
+    <text class="section-title">🔤 多音字乐园</text>
+    <text class="section-desc">在故事中掌握多音字的不同读音</text>
+  </view>
+
+  <!-- 等级筛选 -->
+  <scroll-view scroll-x class="filter-bar">
+    <view class="filter-item {{currentLevel === item.level ? 'active' : ''}}"
+          wx:for="{{levels}}" wx:key="level" data-level="{{item.level}}" bindtap="onLevelTap">
+      <text>{{item.name}}</text>
+    </view>
+  </scroll-view>
+
+  <!-- 绘本列表 -->
+  <view class="story-list">
+    <view class="poly-card card" wx:for="{{stories}}" wx:key="id" data-id="{{item.id}}" bindtap="onStoryTap">
+      <view class="card-border" style="background: {{item.level === 'PL1' ? '#FF6B6B' : item.level === 'PL2' ? '#4ECDC4' : '#6C5CE7'}}"></view>
+      <view class="card-body">
+        <view class="card-top">
+          <text class="card-title">{{item.title}}</text>
+          <text class="level-tag" style="background: {{item.level === 'PL1' ? '#FF6B6B' : item.level === 'PL2' ? '#4ECDC4' : '#6C5CE7'}}">{{item.levelName}}</text>
+        </view>
+        <view class="poly-chars">
+          <text class="poly-item" wx:for="{{item.polyChars}}" wx:for-item="pc" wx:key="char">
+            {{pc.char}} {{pc.readings[0].pinyin}}/{{pc.readings[1].pinyin}}
+          </text>
+        </view>
+        <view class="card-footer">
+          <text class="card-info">{{item.polyChars.length}}个多音字 · {{item.pages.length}}页故事 · {{item.quiz.length}}道闯关</text>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>
+

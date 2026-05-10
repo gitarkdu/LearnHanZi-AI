@@ -1,0 +1,153 @@
+<view class="page-container assess">
+
+  <!-- ========== 1. 年级选择视图 ========== -->
+  <view class="select-view" wx:if="{{mode === 'select'}}">
+    <view class="select-header">
+      <text class="select-title">选择起始年级</text>
+      <text class="select-desc">从选择的年级开始逐字测评，之前的册次默认已掌握</text>
+    </view>
+    <view class="grade-options">
+      <view class="grade-option-card {{selectedGrade === item.grade ? 'active' : ''}}"
+            wx:for="{{gradeOptions}}" wx:key="grade"
+            data-grade="{{item.grade}}" bindtap="onSelectGrade">
+        <text class="grade-option-name">{{item.label}}</text>
+        <text class="grade-option-count">{{item.count}}字</text>
+      </view>
+    </view>
+    <view class="select-footer">
+      <view class="btn btn-primary btn-block btn-lg" wx:if="{{!hasPreviousResult}}" bindtap="startAssess">开始测评</view>
+      <view class="btn btn-outline btn-block" wx:if="{{hasPreviousResult}}" bindtap="confirmRestart" style="margin-top:16rpx;">重新测评</view>
+    </view>
+  </view>
+
+  <!-- ========== 2. 详细测评视图 ========== -->
+  <view class="assess-view" wx:if="{{mode === 'detail'}}">
+    <view class="assess-info">
+      <view class="assess-info-row">
+        <view style="display:flex;align-items:center;gap:12rpx;">
+          <text class="assess-mode-tag detail-tag">识字测评</text>
+          <text class="assess-grade-text">{{detailGradeLabel}}</text>
+        </view>
+        <view class="btn btn-sm btn-outline pause-btn" bindtap="pauseAssess">暂停</view>
+      </view>
+      <view class="detail-progress-row">
+        <text class="detail-page-text">第 {{detailPage + 1}} / {{detailTotalPages}} 页</text>
+        <text class="detail-known-text">已认识 <text class="count-num">{{detailKnownCount}}</text> / {{detailTotalCount}}字</text>
+      </view>
+      <view class="assess-count-row">
+        <text class="total-known-text">总识字 <text class="count-num">{{totalKnownCount}}</text></text>
+      </view>
+      <view class="progress-bar">
+        <view class="progress-fill" style="width: {{detailTotalCount > 0 ? (detailKnownCount / detailTotalCount * 100) : 0}}%"></view>
+      </view>
+    </view>
+    <view class="assess-grid">
+      <view class="char-cell {{item.known ? 'known' : ''}}"
+            wx:for="{{detailPageChars}}" wx:key="index"
+            data-index="{{index}}" data-char="{{item.char}}"
+            bindtap="onDetailCharTap" bindlongpress="onDetailCharLongPress">
+        <text class="char-text">{{item.char}}</text>
+      </view>
+    </view>
+    <view class="assess-footer">
+      <view class="btn btn-secondary btn-sm" bindtap="markDetailAllKnown">本页全认识</view>
+      <view class="footer-nav">
+        <view class="btn btn-sm {{detailPage === 0 ? 'disabled' : ''}}" bindtap="detailPrevPage">上页</view>
+        <text class="page-info">{{detailPage + 1}} / {{detailTotalPages}}</text>
+        <view class="btn btn-primary btn-sm" bindtap="detailNextPage">{{detailPage >= detailTotalPages - 1 ? '下一册' : '下页'}}</view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 数学验证弹窗 -->
+  <view wx:if="{{showMathVerify}}" class="math-verify-mask">
+    <view class="math-verify-card">
+      <view class="math-verify-title">安全验证</view>
+      <view class="math-verify-problem">
+        <text class="math-num">{{mathA}}</text>
+        <text class="math-op">{{mathOp}}</text>
+        <text class="math-num">{{mathB}}</text>
+        <text class="math-op"> = ?</text>
+      </view>
+      <view class="math-verify-row">
+        <input class="math-verify-input" type="number" placeholder="请输入验证码" bindinput="onMathInput" value="{{mathInput}}" adjust-position="false" focus="{{showMathVerify}}" />
+        <button class="math-verify-btn" bindtap="onMathConfirm">验证</button>
+      </view>
+    </view>
+  </view>
+
+  <!-- ========== 3. 结果报告视图 ========== -->
+  <view class="report-view" wx:if="{{mode === 'report' && reportData}}">
+    <view class="report-summary">
+      <view class="report-level-badge">
+        <text class="report-level-text">{{reportData.levelText}}</text>
+      </view>
+      <view class="report-total">
+        <text class="report-total-num">{{reportData.totalKnown}}</text>
+        <text class="report-total-unit">/ {{reportData.totalAll}} 字</text>
+      </view>
+      <text class="report-desc">{{reportData.levelDesc}}</text>
+    </view>
+
+    <view class="report-recommend">
+      <text class="recommend-label">推荐学习起点</text>
+      <view class="recommend-grade">
+        <text class="recommend-grade-text">{{reportData.recommendLabel}}</text>
+      </view>
+    </view>
+
+    <view class="report-grades">
+      <text class="report-section-title">各册掌握情况</text>
+      <view class="grade-report-item {{item.isRecommend ? 'recommend' : ''}} {{item.status}}"
+            wx:for="{{reportData.gradeList}}" wx:key="grade">
+        <view class="grade-report-header">
+          <text class="grade-report-name">{{item.label}}</text>
+          <text class="grade-report-status status-{{item.status}}">{{item.statusText}}</text>
+        </view>
+        <view class="progress-bar small">
+          <view class="progress-fill progress-{{item.status}}" style="width: {{item.progress}}%"></view>
+        </view>
+        <text class="grade-report-count">{{item.known}} / {{item.total}}</text>
+      </view>
+    </view>
+
+    <view class="report-actions">
+      <view class="btn btn-primary btn-block btn-lg" bindtap="startLearning">开始学习</view>
+      <view class="btn btn-secondary btn-block" bindtap="restartAssess">重新测评</view>
+      <view class="btn btn-outline btn-block" bindtap="goReport">导出测评报告</view>
+    </view>
+  </view>
+
+  <!-- ========== 汉字详情底部弹出面板 ========== -->
+  <view class="char-detail-mask" wx:if="{{showCharDetail}}" bindtap="closeCharDetail">
+    <view class="char-detail-panel" catchtap="">
+      <view class="char-detail-header">
+        <text class="char-detail-char">{{charDetailInfo.char}}</text>
+      </view>
+      <view class="char-detail-body">
+        <view class="char-detail-row">
+          <text class="char-detail-label">拼音</text>
+          <text class="char-detail-value">{{charDetailInfo.pinyin}}</text>
+        </view>
+        <view class="char-detail-row">
+          <text class="char-detail-label">笔画</text>
+          <text class="char-detail-value">{{charDetailInfo.strokes}}</text>
+        </view>
+        <view class="char-detail-row">
+          <text class="char-detail-label">出自</text>
+          <text class="char-detail-value">{{charDetailInfo.grade}}</text>
+        </view>
+        <view wx:if="{{charDetailInfo.words.length > 0}}" class="char-detail-words">
+          <text class="char-detail-label">组词</text>
+          <view class="char-detail-words-list">
+            <text wx:for="{{charDetailInfo.words}}" wx:key="index" class="word-tag">{{item}}</text>
+          </view>
+        </view>
+      </view>
+      <view class="char-detail-close">
+        <text class="char-detail-close-text">关闭</text>
+      </view>
+    </view>
+  </view>
+
+</view>

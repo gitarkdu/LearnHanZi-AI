@@ -1,0 +1,66 @@
+.profile-hero { margin: -32rpx -32rpx 24rpx -32rpx; padding: 40rpx 32rpx 36rpx; border-radius: 0 0 32rpx 32rpx; }
+.hero-top { display: flex; align-items: center; gap: 20rpx; }
+.hero-avatar { width: 120rpx; height: 120rpx; border-radius: 50%; background: rgba(255,255,255,0.3); display: flex; align-items: center; justify-content: center; font-size: 64rpx; border: 4rpx solid rgba(255,255,255,0.6); }
+.hero-info { flex: 1; }
+.hero-name { font-size: 36rpx; font-weight: bold; color: #fff; display: block; }
+.hero-meta { font-size: 24rpx; color: rgba(255,255,255,0.85); margin-top: 4rpx; display: block; }
+.hero-actions { display: flex; gap: 16rpx; }
+.hero-btn { width: 64rpx; height: 64rpx; border-radius: 50%; background: rgba(255,255,255,0.2); display: flex; align-items: center; justify-content: center; font-size: 28rpx; }
+.hero-stats { display: flex; align-items: center; margin-top: 32rpx; gap: 24rpx; }
+.hero-number { flex-shrink: 0; }
+.hero-big-num { font-size: 96rpx; font-weight: bold; color: #fff; display: block; line-height: 1.1; }
+.hero-num-label { font-size: 24rpx; color: rgba(255,255,255,0.9); display: block; margin-top: 4rpx; }
+.hero-rank-cards { flex: 1; display: flex; flex-direction: column; gap: 12rpx; }
+.rank-card { background: rgba(255,255,255,0.2); border-radius: 16rpx; padding: 16rpx 20rpx; display: flex; align-items: center; gap: 12rpx; }
+.rank-icon { font-size: 28rpx; }
+.rank-text { font-size: 22rpx; color: rgba(255,255,255,0.9); }
+.rank-pct { font-size: 28rpx; font-weight: bold; color: #FFD166; }
+.stats-section { margin-bottom: 24rpx; }
+/* 识字等级 + 同龄对比 */
+.insight-row { display: flex; gap: 20rpx; margin-bottom: 24rpx; }
+.insight-card { flex: 1; background: #FFF; border-radius: 20rpx; padding: 28rpx; box-shadow: 0 2rpx 12rpx rgba(0,0,0,0.06); }
+.level-card { display: flex; flex-direction: column; gap: 12rpx; }
+.level-badge { width: 80rpx; height: 80rpx; border-radius: 18rpx; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.level-badge-text { font-size: 28rpx; font-weight: bold; color: #FFF; }
+.level-badge-emoji { font-size: 20rpx; }
+.level-title { font-size: 30rpx; font-weight: bold; color: #2D3142; }
+.level-desc { font-size: 22rpx; color: #888; line-height: 1.5; }
+.level-tags { display: flex; flex-wrap: wrap; gap: 10rpx; margin-top: 4rpx; }
+.level-tag { font-size: 20rpx; padding: 6rpx 16rpx; border-radius: 20rpx; }
+.peer-card { display: flex; flex-direction: column; gap: 16rpx; }
+.peer-title { font-size: 22rpx; color: #999; }
+.peer-bar-row { display: flex; align-items: center; gap: 12rpx; }
+.peer-icon { font-size: 28rpx; flex-shrink: 0; }
+.peer-bar-info { flex: 1; }
+.peer-bar-name { font-size: 20rpx; color: #666; display: block; margin-bottom: 6rpx; }
+.peer-bar-track { height: 14rpx; background: #F0F0F0; border-radius: 7rpx; overflow: hidden; }
+.peer-bar-fill { height: 100%; border-radius: 7rpx; transition: width 0.3s; }
+.peer-bar-val { font-size: 22rpx; font-weight: bold; flex-shrink: 0; min-width: 80rpx; text-align: right; }
+.peer-summary { background: #FFF5F0; border-radius: 12rpx; padding: 16rpx 20rpx; border-left: 6rpx solid #FF6B6B; margin-top: 4rpx; }
+.peer-summary-text { font-size: 20rpx; color: #666; line-height: 1.5; }
+.peer-summary-bold { font-weight: bold; color: #2D3142; }
+.section { margin-bottom: 24rpx; }
+.section-title { font-size: 30rpx; font-weight: bold; color: var(--color-text); display: block; margin-bottom: 20rpx; }
+.progress-card { padding: 8rpx 0; }
+.progress-text { font-size: 24rpx; color: var(--color-text-secondary); display: block; margin: 8rpx 0 16rpx; }
+.view-chars-link { color: var(--color-primary); font-size: 24rpx; margin-left: 12rpx; }
+.view-chars-link:active { opacity: 0.7; }
+.grade-progress-list { margin-top: 12rpx; }
+.grade-item { display: flex; align-items: center; gap: 12rpx; margin-bottom: 12rpx; }
+.grade-item-extra { background: rgba(255,255,255,0.5); border-radius: 8rpx; padding: 4rpx 8rpx; }
+.progress-fill-extra { background: #FFB74D !important; }
+.grade-name { font-size: 22rpx; color: var(--color-text-secondary); width: 100rpx; flex-shrink: 0; }
+.grade-count { font-size: 22rpx; color: var(--color-text-secondary); width: 80rpx; flex-shrink: 0; text-align: right; }
+.progress-bar.small { height: 8rpx; }
+.medals-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16rpx; }
+.medal-item { display: flex; flex-direction: column; align-items: center; padding: 20rpx 8rpx; border-radius: 16rpx; background: #F5F5F5; }
+.medal-item.earned { background: rgba(253,203,110,0.15); }
+.medal-item.locked { opacity: 0.5; }
+.medal-icon { font-size: 40rpx; margin-bottom: 8rpx; }
+.medal-name { font-size: 20rpx; color: var(--color-text-secondary); }
+.report-link-row { display: flex; align-items: center; justify-content: space-between; margin-top: 24rpx; padding: 20rpx 24rpx; background: #FFF5F5; border-radius: 16rpx; }
+.report-link-text { font-size: 26rpx; color: #FF6B6B; font-weight: 500; }
+.report-link-arrow { font-size: 28rpx; color: #FF6B6B; }
+.profile-study-btn { margin-top: 32rpx; }
+@media (min-width: 600px) { .medals-grid { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 900px) { .medals-grid { grid-template-columns: repeat(6, 1fr); } }

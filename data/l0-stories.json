@@ -1,0 +1,5057 @@
+[
+  {
+    "storyId": "s_L0_001",
+    "title": "我的眼睛",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "我的身体",
+    "stars": 1,
+    "totalChars": 24,
+    "readTime": 1,
+    "tags": [
+      "身体",
+      "五官",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "东",
+      "你",
+      "到",
+      "双",
+      "大",
+      "我",
+      "是",
+      "有",
+      "的",
+      "看",
+      "眼",
+      "睛",
+      "能",
+      "西",
+      "这"
+    ],
+    "newCharsHint": [
+      "眼",
+      "睛",
+      "看"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是我的眼睛。",
+        "imageFileId": "images/L0/s_L0_001/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "我有一双大眼睛。",
+        "imageFileId": "images/L0/s_L0_001/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "眼睛能看东西，我能看到你。",
+        "imageFileId": "images/L0/s_L0_001/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_001/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_002",
+    "title": "我的耳朵",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "我的身体",
+    "stars": 1,
+    "totalChars": 22,
+    "readTime": 1,
+    "tags": [
+      "身体",
+      "五官",
+      "认知"
+    ],
+    "charList": [
+      "两",
+      "只",
+      "听",
+      "声",
+      "好",
+      "小",
+      "我",
+      "是",
+      "有",
+      "朵",
+      "的",
+      "看",
+      "真",
+      "耳",
+      "能",
+      "这",
+      "音"
+    ],
+    "newCharsHint": [
+      "耳",
+      "朵",
+      "听"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是我的耳朵。",
+        "imageFileId": "images/L0/s_L0_002/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "耳朵能听声音。",
+        "imageFileId": "images/L0/s_L0_002/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "我有两只小耳朵，真好看。",
+        "imageFileId": "images/L0/s_L0_002/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_002/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_003",
+    "title": "我的鼻子",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "我的身体",
+    "stars": 1,
+    "totalChars": 22,
+    "readTime": 1,
+    "tags": [
+      "身体",
+      "五官",
+      "认知"
+    ],
+    "charList": [
+      "味",
+      "好",
+      "子",
+      "小",
+      "很",
+      "我",
+      "是",
+      "的",
+      "看",
+      "能",
+      "这",
+      "道",
+      "闻",
+      "鼻"
+    ],
+    "newCharsHint": [
+      "鼻",
+      "闻"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是我的鼻子。",
+        "imageFileId": "images/L0/s_L0_003/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "鼻子能闻味道。",
+        "imageFileId": "images/L0/s_L0_003/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "我的鼻子小小的，很好看。",
+        "imageFileId": "images/L0/s_L0_003/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_003/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_004",
+    "title": "我的嘴巴",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "我的身体",
+    "stars": 1,
+    "totalChars": 21,
+    "readTime": 1,
+    "tags": [
+      "身体",
+      "五官",
+      "认知"
+    ],
+    "charList": [
+      "东",
+      "吃",
+      "和",
+      "唱",
+      "嘴",
+      "巴",
+      "我",
+      "是",
+      "歌",
+      "用",
+      "的",
+      "能",
+      "西",
+      "话",
+      "说",
+      "这"
+    ],
+    "newCharsHint": [
+      "嘴",
+      "巴",
+      "吃"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是我的嘴巴。",
+        "imageFileId": "images/L0/s_L0_004/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "嘴巴能吃东西。",
+        "imageFileId": "images/L0/s_L0_004/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "我用嘴巴说话和唱歌。",
+        "imageFileId": "images/L0/s_L0_004/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_004/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_005",
+    "title": "我的手和脚",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "我的身体",
+    "stars": 1,
+    "totalChars": 21,
+    "readTime": 1,
+    "tags": [
+      "身体",
+      "四肢",
+      "认知"
+    ],
+    "charList": [
+      "写",
+      "字",
+      "小",
+      "我",
+      "手",
+      "是",
+      "用",
+      "的",
+      "脚",
+      "走",
+      "路",
+      "这"
+    ],
+    "newCharsHint": [
+      "手",
+      "脚",
+      "写"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是我的小手。",
+        "imageFileId": "images/L0/s_L0_005/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "这是我的小脚。",
+        "imageFileId": "images/L0/s_L0_005/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "我用手写字，用脚走路。",
+        "imageFileId": "images/L0/s_L0_005/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_005/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_006",
+    "title": "这是爸爸",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "我的家人",
+    "stars": 1,
+    "totalChars": 23,
+    "readTime": 1,
+    "tags": [
+      "家人",
+      "人物",
+      "认知"
+    ],
+    "charList": [
+      "个",
+      "也",
+      "大",
+      "子",
+      "很",
+      "我",
+      "是",
+      "爱",
+      "爸",
+      "的",
+      "这",
+      "高"
+    ],
+    "newCharsHint": [
+      "爸",
+      "高",
+      "爱"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是我的爸爸。",
+        "imageFileId": "images/L0/s_L0_006/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "爸爸个子很高很大。",
+        "imageFileId": "images/L0/s_L0_006/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "我爱爸爸，爸爸也爱我。",
+        "imageFileId": "images/L0/s_L0_006/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_006/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_007",
+    "title": "这是妈妈",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "我的家人",
+    "stars": 1,
+    "totalChars": 21,
+    "readTime": 1,
+    "tags": [
+      "家人",
+      "人物",
+      "认知"
+    ],
+    "charList": [
+      "也",
+      "好",
+      "妈",
+      "对",
+      "我",
+      "是",
+      "爱",
+      "的",
+      "真",
+      "这"
+    ],
+    "newCharsHint": [
+      "妈",
+      "对"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是我的妈妈。",
+        "imageFileId": "images/L0/s_L0_007/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "妈妈对我真好。",
+        "imageFileId": "images/L0/s_L0_007/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "我爱妈妈，妈妈也爱我。",
+        "imageFileId": "images/L0/s_L0_007/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_007/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_008",
+    "title": "这是爷爷",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "我的家人",
+    "stars": 1,
+    "totalChars": 22,
+    "readTime": 1,
+    "tags": [
+      "家人",
+      "人物",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "了",
+      "发",
+      "和",
+      "头",
+      "开",
+      "心",
+      "我",
+      "是",
+      "爷",
+      "玩",
+      "白",
+      "的",
+      "真",
+      "起",
+      "这"
+    ],
+    "newCharsHint": [
+      "爷",
+      "白",
+      "玩"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是我的爷爷。",
+        "imageFileId": "images/L0/s_L0_008/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "爷爷头发白了。",
+        "imageFileId": "images/L0/s_L0_008/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "爷爷和我一起玩，真开心。",
+        "imageFileId": "images/L0/s_L0_008/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_008/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_009",
+    "title": "这是奶奶",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "我的家人",
+    "stars": 1,
+    "totalChars": 23,
+    "readTime": 1,
+    "tags": [
+      "家人",
+      "人物",
+      "认知"
+    ],
+    "charList": [
+      "做",
+      "吃",
+      "喜",
+      "奶",
+      "好",
+      "我",
+      "是",
+      "欢",
+      "的",
+      "真",
+      "给",
+      "这"
+    ],
+    "newCharsHint": [
+      "奶",
+      "给",
+      "做"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是我的奶奶。",
+        "imageFileId": "images/L0/s_L0_009/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "奶奶给我做好吃的。",
+        "imageFileId": "images/L0/s_L0_009/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "我喜欢奶奶，奶奶真好。",
+        "imageFileId": "images/L0/s_L0_009/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_009/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_010",
+    "title": "我的哥哥",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "我的家人",
+    "stars": 1,
+    "totalChars": 23,
+    "readTime": 1,
+    "tags": [
+      "家人",
+      "人物",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "和",
+      "哥",
+      "好",
+      "对",
+      "很",
+      "我",
+      "是",
+      "爱",
+      "玩",
+      "的",
+      "起",
+      "这"
+    ],
+    "newCharsHint": [
+      "哥",
+      "起"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是我的哥哥。",
+        "imageFileId": "images/L0/s_L0_010/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "哥哥和我一起玩。",
+        "imageFileId": "images/L0/s_L0_010/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "哥哥对我很好，我爱哥哥。",
+        "imageFileId": "images/L0/s_L0_010/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_010/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_011",
+    "title": "大米饭",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "吃的食物",
+    "stars": 1,
+    "totalChars": 22,
+    "readTime": 1,
+    "tags": [
+      "食物",
+      "主食",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "吃",
+      "大",
+      "天",
+      "好",
+      "我",
+      "是",
+      "每",
+      "白",
+      "的",
+      "真",
+      "碗",
+      "米",
+      "色",
+      "这",
+      "饭"
+    ],
+    "newCharsHint": [
+      "米",
+      "饭",
+      "碗"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是一碗米饭。",
+        "imageFileId": "images/L0/s_L0_011/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "米饭是白色的。",
+        "imageFileId": "images/L0/s_L0_011/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "我每天吃大米饭，真好吃。",
+        "imageFileId": "images/L0/s_L0_011/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_011/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_012",
+    "title": "好吃的苹果",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "吃的食物",
+    "stars": 1,
+    "totalChars": 22,
+    "readTime": 1,
+    "tags": [
+      "食物",
+      "水果",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "个",
+      "又",
+      "吃",
+      "大",
+      "好",
+      "是",
+      "果",
+      "的",
+      "真",
+      "红",
+      "色",
+      "苹",
+      "这"
+    ],
+    "newCharsHint": [
+      "苹",
+      "果"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是一个大苹果。",
+        "imageFileId": "images/L0/s_L0_012/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "苹果是红色的。",
+        "imageFileId": "images/L0/s_L0_012/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "苹果又大又红，真好吃。",
+        "imageFileId": "images/L0/s_L0_012/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_012/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_013",
+    "title": "黄香蕉",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "吃的食物",
+    "stars": 1,
+    "totalChars": 21,
+    "readTime": 1,
+    "tags": [
+      "食物",
+      "水果",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "又",
+      "吃",
+      "我",
+      "是",
+      "根",
+      "爱",
+      "甜",
+      "的",
+      "色",
+      "蕉",
+      "软",
+      "这",
+      "香",
+      "黄"
+    ],
+    "newCharsHint": [
+      "香",
+      "蕉",
+      "根"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是一根香蕉。",
+        "imageFileId": "images/L0/s_L0_013/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "香蕉是黄色的。",
+        "imageFileId": "images/L0/s_L0_013/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "香蕉又甜又软，我爱吃。",
+        "imageFileId": "images/L0/s_L0_013/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_013/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_014",
+    "title": "鸡蛋",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "吃的食物",
+    "stars": 1,
+    "totalChars": 21,
+    "readTime": 1,
+    "tags": [
+      "食物",
+      "蛋",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "个",
+      "吃",
+      "圆",
+      "天",
+      "好",
+      "我",
+      "是",
+      "每",
+      "的",
+      "真",
+      "蛋",
+      "这",
+      "鸡"
+    ],
+    "newCharsHint": [
+      "鸡",
+      "蛋",
+      "每"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是鸡蛋。",
+        "imageFileId": "images/L0/s_L0_014/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "鸡蛋是圆圆的。",
+        "imageFileId": "images/L0/s_L0_014/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "我每天吃一个鸡蛋，真好吃。",
+        "imageFileId": "images/L0/s_L0_014/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_014/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_015",
+    "title": "喝牛奶",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "吃的食物",
+    "stars": 1,
+    "totalChars": 23,
+    "readTime": 1,
+    "tags": [
+      "食物",
+      "饮品",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "喝",
+      "天",
+      "奶",
+      "好",
+      "我",
+      "是",
+      "杯",
+      "每",
+      "牛",
+      "白",
+      "的",
+      "真",
+      "色",
+      "这"
+    ],
+    "newCharsHint": [
+      "牛",
+      "奶",
+      "喝"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是一杯牛奶。",
+        "imageFileId": "images/L0/s_L0_015/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "牛奶是白色的。",
+        "imageFileId": "images/L0/s_L0_015/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "我每天喝一杯牛奶，真好喝。",
+        "imageFileId": "images/L0/s_L0_015/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_015/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_016",
+    "title": "小杯子",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "用的东西",
+    "stars": 1,
+    "totalChars": 20,
+    "readTime": 1,
+    "tags": [
+      "用品",
+      "生活",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "个",
+      "喝",
+      "好",
+      "子",
+      "小",
+      "我",
+      "是",
+      "杯",
+      "水",
+      "用",
+      "看",
+      "真",
+      "这"
+    ],
+    "newCharsHint": [
+      "杯",
+      "水"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是杯子。",
+        "imageFileId": "images/L0/s_L0_016/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "我用杯子喝水。",
+        "imageFileId": "images/L0/s_L0_016/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "这是一个小杯子，真好看。",
+        "imageFileId": "images/L0/s_L0_016/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_016/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_017",
+    "title": "大碗",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "用的东西",
+    "stars": 1,
+    "totalChars": 21,
+    "readTime": 1,
+    "tags": [
+      "用品",
+      "生活",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "个",
+      "吃",
+      "多",
+      "大",
+      "得",
+      "我",
+      "是",
+      "有",
+      "用",
+      "真",
+      "碗",
+      "米",
+      "这",
+      "里",
+      "饭"
+    ],
+    "newCharsHint": [
+      "碗",
+      "里"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是一个大碗。",
+        "imageFileId": "images/L0/s_L0_017/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "碗里有米饭。",
+        "imageFileId": "images/L0/s_L0_017/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "我用大碗吃饭，吃得真多。",
+        "imageFileId": "images/L0/s_L0_017/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_017/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_018",
+    "title": "筷子和勺子",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "用的东西",
+    "stars": 1,
+    "totalChars": 22,
+    "readTime": 1,
+    "tags": [
+      "用品",
+      "生活",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "个",
+      "勺",
+      "双",
+      "吃",
+      "和",
+      "子",
+      "小",
+      "我",
+      "是",
+      "用",
+      "筷",
+      "这",
+      "饭"
+    ],
+    "newCharsHint": [
+      "筷",
+      "勺"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是一双筷子。",
+        "imageFileId": "images/L0/s_L0_018/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "这是一个小勺子。",
+        "imageFileId": "images/L0/s_L0_018/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "我用筷子和勺子吃饭。",
+        "imageFileId": "images/L0/s_L0_018/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_018/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_019",
+    "title": "我的小书包",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "用的东西",
+    "stars": 1,
+    "totalChars": 21,
+    "readTime": 1,
+    "tags": [
+      "用品",
+      "学习",
+      "认知"
+    ],
+    "charList": [
+      "上",
+      "书",
+      "包",
+      "学",
+      "开",
+      "心",
+      "我",
+      "是",
+      "有",
+      "的",
+      "真",
+      "着",
+      "背",
+      "这",
+      "里"
+    ],
+    "newCharsHint": [
+      "书",
+      "包",
+      "学"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是我的书包。",
+        "imageFileId": "images/L0/s_L0_019/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "书包里有书。",
+        "imageFileId": "images/L0/s_L0_019/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "我背着书包上学，真开心。",
+        "imageFileId": "images/L0/s_L0_019/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_019/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_020",
+    "title": "大桌子",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "用的东西",
+    "stars": 1,
+    "totalChars": 24,
+    "readTime": 1,
+    "tags": [
+      "用品",
+      "家具",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "上",
+      "在",
+      "大",
+      "子",
+      "小",
+      "张",
+      "我",
+      "把",
+      "旁",
+      "是",
+      "有",
+      "桌",
+      "椅",
+      "画",
+      "边",
+      "这"
+    ],
+    "newCharsHint": [
+      "桌",
+      "椅",
+      "画"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是一张大桌子。",
+        "imageFileId": "images/L0/s_L0_020/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "我在桌子上画画。",
+        "imageFileId": "images/L0/s_L0_020/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "桌子旁边有一把小椅子。",
+        "imageFileId": "images/L0/s_L0_020/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_020/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_021",
+    "title": "小狗",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "动物朋友",
+    "stars": 1,
+    "totalChars": 22,
+    "readTime": 1,
+    "tags": [
+      "动物",
+      "宠物",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "会",
+      "只",
+      "叫",
+      "可",
+      "喜",
+      "小",
+      "我",
+      "是",
+      "欢",
+      "汪",
+      "爱",
+      "狗",
+      "真",
+      "这"
+    ],
+    "newCharsHint": [
+      "狗",
+      "汪"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是一只小狗。",
+        "imageFileId": "images/L0/s_L0_021/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "小狗会汪汪叫。",
+        "imageFileId": "images/L0/s_L0_021/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "我喜欢小狗，小狗真可爱。",
+        "imageFileId": "images/L0/s_L0_021/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_021/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_022",
+    "title": "小猫",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "动物朋友",
+    "stars": 1,
+    "totalChars": 21,
+    "readTime": 1,
+    "tags": [
+      "动物",
+      "宠物",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "会",
+      "只",
+      "叫",
+      "可",
+      "吃",
+      "喵",
+      "小",
+      "是",
+      "爱",
+      "猫",
+      "真",
+      "这",
+      "鱼"
+    ],
+    "newCharsHint": [
+      "猫",
+      "喵",
+      "鱼"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是一只小猫。",
+        "imageFileId": "images/L0/s_L0_022/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "小猫会喵喵叫。",
+        "imageFileId": "images/L0/s_L0_022/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "小猫爱吃小鱼，真可爱。",
+        "imageFileId": "images/L0/s_L0_022/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_022/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_023",
+    "title": "小鸟",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "动物朋友",
+    "stars": 1,
+    "totalChars": 22,
+    "readTime": 1,
+    "tags": [
+      "动物",
+      "飞禽",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "上",
+      "会",
+      "只",
+      "听",
+      "唱",
+      "在",
+      "天",
+      "好",
+      "小",
+      "得",
+      "是",
+      "歌",
+      "真",
+      "这",
+      "飞",
+      "鸟"
+    ],
+    "newCharsHint": [
+      "鸟",
+      "唱",
+      "歌"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是一只小鸟。",
+        "imageFileId": "images/L0/s_L0_023/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "小鸟在天上飞。",
+        "imageFileId": "images/L0/s_L0_023/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "小鸟会唱歌，唱得真好听。",
+        "imageFileId": "images/L0/s_L0_023/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_023/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_024",
+    "title": "小鱼",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "动物朋友",
+    "stars": 1,
+    "totalChars": 22,
+    "readTime": 1,
+    "tags": [
+      "动物",
+      "水族",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "喜",
+      "在",
+      "好",
+      "小",
+      "我",
+      "是",
+      "条",
+      "欢",
+      "水",
+      "游",
+      "看",
+      "真",
+      "这",
+      "里",
+      "鱼"
+    ],
+    "newCharsHint": [
+      "游"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是一条小鱼。",
+        "imageFileId": "images/L0/s_L0_024/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "小鱼在水里游。",
+        "imageFileId": "images/L0/s_L0_024/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "小鱼真好看，我喜欢小鱼。",
+        "imageFileId": "images/L0/s_L0_024/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_024/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_025",
+    "title": "小白兔",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "动物朋友",
+    "stars": 1,
+    "totalChars": 23,
+    "readTime": 1,
+    "tags": [
+      "动物",
+      "哺乳",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "兔",
+      "只",
+      "可",
+      "吃",
+      "小",
+      "是",
+      "有",
+      "朵",
+      "爱",
+      "白",
+      "真",
+      "耳",
+      "草",
+      "这",
+      "长"
+    ],
+    "newCharsHint": [
+      "兔",
+      "长"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是一只小白兔。",
+        "imageFileId": "images/L0/s_L0_025/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "小白兔有长耳朵。",
+        "imageFileId": "images/L0/s_L0_025/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "小白兔爱吃草，真可爱。",
+        "imageFileId": "images/L0/s_L0_025/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_025/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_026",
+    "title": "红色的花",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "植物花草",
+    "stars": 1,
+    "totalChars": 22,
+    "readTime": 1,
+    "tags": [
+      "植物",
+      "花",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "喜",
+      "好",
+      "我",
+      "是",
+      "朵",
+      "欢",
+      "的",
+      "看",
+      "真",
+      "红",
+      "色",
+      "花",
+      "这",
+      "香"
+    ],
+    "newCharsHint": [
+      "花",
+      "朵"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是一朵红色的花。",
+        "imageFileId": "images/L0/s_L0_026/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "花真好看。",
+        "imageFileId": "images/L0/s_L0_026/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "我喜欢好看的花，花真香。",
+        "imageFileId": "images/L0/s_L0_026/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_026/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_027",
+    "title": "小草",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "植物花草",
+    "stars": 1,
+    "totalChars": 21,
+    "readTime": 1,
+    "tags": [
+      "植物",
+      "草",
+      "认知"
+    ],
+    "charList": [
+      "上",
+      "地",
+      "多",
+      "好",
+      "小",
+      "很",
+      "我",
+      "是",
+      "有",
+      "爱",
+      "的",
+      "看",
+      "真",
+      "绿",
+      "色",
+      "草"
+    ],
+    "newCharsHint": [
+      "草",
+      "绿"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "地上有很多小草。",
+        "imageFileId": "images/L0/s_L0_027/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "草是绿色的。",
+        "imageFileId": "images/L0/s_L0_027/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "小草真好看，我爱小草。",
+        "imageFileId": "images/L0/s_L0_027/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_027/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_028",
+    "title": "大树",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "植物花草",
+    "stars": 1,
+    "totalChars": 24,
+    "readTime": 1,
+    "tags": [
+      "植物",
+      "树",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "上",
+      "叶",
+      "在",
+      "大",
+      "子",
+      "小",
+      "是",
+      "有",
+      "树",
+      "棵",
+      "的",
+      "真",
+      "绿",
+      "色",
+      "这",
+      "高",
+      "鸟"
+    ],
+    "newCharsHint": [
+      "树",
+      "棵"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是一棵大树。",
+        "imageFileId": "images/L0/s_L0_028/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "树上有绿色的叶子。",
+        "imageFileId": "images/L0/s_L0_028/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "大树真高大，小鸟在树上。",
+        "imageFileId": "images/L0/s_L0_028/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_028/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_029",
+    "title": "绿叶子",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "植物花草",
+    "stars": 1,
+    "totalChars": 21,
+    "readTime": 1,
+    "tags": [
+      "植物",
+      "叶子",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "叶",
+      "好",
+      "子",
+      "我",
+      "是",
+      "爱",
+      "片",
+      "的",
+      "看",
+      "真",
+      "绿",
+      "色",
+      "这"
+    ],
+    "newCharsHint": [
+      "叶",
+      "片"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是一片叶子。",
+        "imageFileId": "images/L0/s_L0_029/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "叶子是绿色的。",
+        "imageFileId": "images/L0/s_L0_029/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "叶子真好看，我爱绿叶。",
+        "imageFileId": "images/L0/s_L0_029/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_029/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_030",
+    "title": "大果实",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "植物花草",
+    "stars": 1,
+    "totalChars": 22,
+    "readTime": 1,
+    "tags": [
+      "植物",
+      "果实",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "上",
+      "个",
+      "又",
+      "吃",
+      "在",
+      "大",
+      "好",
+      "实",
+      "是",
+      "果",
+      "树",
+      "甜",
+      "真",
+      "这",
+      "长"
+    ],
+    "newCharsHint": [
+      "果",
+      "实"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是一个大果实。",
+        "imageFileId": "images/L0/s_L0_030/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "果实长在树上。",
+        "imageFileId": "images/L0/s_L0_030/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "果实真好吃，又大又甜。",
+        "imageFileId": "images/L0/s_L0_030/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_030/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_031",
+    "title": "红色",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "颜色形状",
+    "stars": 1,
+    "totalChars": 22,
+    "readTime": 1,
+    "tags": [
+      "颜色",
+      "认知"
+    ],
+    "charList": [
+      "也",
+      "好",
+      "我",
+      "是",
+      "果",
+      "的",
+      "看",
+      "真",
+      "红",
+      "色",
+      "花",
+      "苹",
+      "认",
+      "识"
+    ],
+    "newCharsHint": [
+      "红",
+      "认",
+      "识"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "我认识红色。",
+        "imageFileId": "images/L0/s_L0_031/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "苹果是红色的。",
+        "imageFileId": "images/L0/s_L0_031/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "花也是红色的，红色真好看。",
+        "imageFileId": "images/L0/s_L0_031/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_031/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_032",
+    "title": "蓝色",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "颜色形状",
+    "stars": 1,
+    "totalChars": 22,
+    "readTime": 1,
+    "tags": [
+      "颜色",
+      "认知"
+    ],
+    "charList": [
+      "也",
+      "大",
+      "天",
+      "好",
+      "我",
+      "是",
+      "海",
+      "的",
+      "看",
+      "真",
+      "色",
+      "蓝",
+      "认",
+      "识"
+    ],
+    "newCharsHint": [
+      "蓝",
+      "海"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "我认识蓝色。",
+        "imageFileId": "images/L0/s_L0_032/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "天是蓝色的。",
+        "imageFileId": "images/L0/s_L0_032/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "大海也是蓝色的，蓝色真好看。",
+        "imageFileId": "images/L0/s_L0_032/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_032/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_033",
+    "title": "黄色",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "颜色形状",
+    "stars": 1,
+    "totalChars": 23,
+    "readTime": 1,
+    "tags": [
+      "颜色",
+      "认知"
+    ],
+    "charList": [
+      "也",
+      "太",
+      "好",
+      "我",
+      "是",
+      "的",
+      "看",
+      "真",
+      "色",
+      "蕉",
+      "认",
+      "识",
+      "阳",
+      "香",
+      "黄"
+    ],
+    "newCharsHint": [
+      "黄"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "我认识黄色。",
+        "imageFileId": "images/L0/s_L0_033/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "香蕉是黄色的。",
+        "imageFileId": "images/L0/s_L0_033/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "太阳也是黄色的，黄色真好看。",
+        "imageFileId": "images/L0/s_L0_033/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_033/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_034",
+    "title": "大和小",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "颜色形状",
+    "stars": 1,
+    "totalChars": 23,
+    "readTime": 1,
+    "tags": [
+      "大小",
+      "对比",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "个",
+      "大",
+      "好",
+      "小",
+      "很",
+      "是",
+      "玩",
+      "球",
+      "这",
+      "都"
+    ],
+    "newCharsHint": [
+      "球"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是一个大球。",
+        "imageFileId": "images/L0/s_L0_034/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "这是一个小球。",
+        "imageFileId": "images/L0/s_L0_034/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "大球很大，小球很小，都好玩。",
+        "imageFileId": "images/L0/s_L0_034/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_034/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_035",
+    "title": "圆和方",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "颜色形状",
+    "stars": 1,
+    "totalChars": 22,
+    "readTime": 1,
+    "tags": [
+      "形状",
+      "对比",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "不",
+      "和",
+      "圆",
+      "子",
+      "方",
+      "是",
+      "样",
+      "球",
+      "的",
+      "盒",
+      "这",
+      "都"
+    ],
+    "newCharsHint": [
+      "圆",
+      "方",
+      "盒"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是圆圆的球。",
+        "imageFileId": "images/L0/s_L0_035/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "这是方方的盒子。",
+        "imageFileId": "images/L0/s_L0_035/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "圆的和方的，都不一样。",
+        "imageFileId": "images/L0/s_L0_035/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_035/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_036",
+    "title": "一二三",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "数字",
+    "stars": 1,
+    "totalChars": 23,
+    "readTime": 1,
+    "tags": [
+      "数字",
+      "数学",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "三",
+      "两",
+      "二",
+      "于",
+      "会",
+      "加",
+      "只",
+      "小",
+      "我",
+      "数",
+      "棒",
+      "狗",
+      "猫",
+      "真",
+      "等"
+    ],
+    "newCharsHint": [
+      "一",
+      "二",
+      "三",
+      "加"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "我会数一、二、三。",
+        "imageFileId": "images/L0/s_L0_036/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "一只小狗，两只小猫。",
+        "imageFileId": "images/L0/s_L0_036/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "一加二等于三，我真棒。",
+        "imageFileId": "images/L0/s_L0_036/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_036/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_037",
+    "title": "四五六",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "数字",
+    "stars": 1,
+    "totalChars": 21,
+    "readTime": 1,
+    "tags": [
+      "数字",
+      "数学",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "于",
+      "五",
+      "会",
+      "六",
+      "加",
+      "四",
+      "我",
+      "数",
+      "棒",
+      "真",
+      "等"
+    ],
+    "newCharsHint": [
+      "四",
+      "五",
+      "六"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "我会数四、五、六。",
+        "imageFileId": "images/L0/s_L0_037/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "四加一等于五。",
+        "imageFileId": "images/L0/s_L0_037/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "五加一等于六，我真棒。",
+        "imageFileId": "images/L0/s_L0_037/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_037/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_038",
+    "title": "七八九",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "数字",
+    "stars": 1,
+    "totalChars": 21,
+    "readTime": 1,
+    "tags": [
+      "数字",
+      "数学",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "七",
+      "九",
+      "于",
+      "会",
+      "八",
+      "加",
+      "我",
+      "数",
+      "棒",
+      "真",
+      "等"
+    ],
+    "newCharsHint": [
+      "七",
+      "八",
+      "九"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "我会数七、八、九。",
+        "imageFileId": "images/L0/s_L0_038/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "七加一等于八。",
+        "imageFileId": "images/L0/s_L0_038/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "八加一等于九，我真棒。",
+        "imageFileId": "images/L0/s_L0_038/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_038/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_039",
+    "title": "十",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "数字",
+    "stars": 1,
+    "totalChars": 20,
+    "readTime": 1,
+    "tags": [
+      "数字",
+      "数学",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "个",
+      "九",
+      "于",
+      "会",
+      "加",
+      "十",
+      "头",
+      "我",
+      "手",
+      "指",
+      "数",
+      "有",
+      "棒",
+      "真",
+      "等"
+    ],
+    "newCharsHint": [
+      "十",
+      "指"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "我会数十。",
+        "imageFileId": "images/L0/s_L0_039/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "我有十个手指头。",
+        "imageFileId": "images/L0/s_L0_039/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "九加一等于十，我真棒。",
+        "imageFileId": "images/L0/s_L0_039/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_039/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_040",
+    "title": "数一数",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "数字",
+    "stars": 1,
+    "totalChars": 20,
+    "readTime": 1,
+    "tags": [
+      "数字",
+      "复习",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "会",
+      "到",
+      "十",
+      "好",
+      "我",
+      "数",
+      "棒",
+      "玩",
+      "真",
+      "都"
+    ],
+    "newCharsHint": [
+      "到",
+      "都"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "我会数一数。",
+        "imageFileId": "images/L0/s_L0_040/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "一到十我都会数。",
+        "imageFileId": "images/L0/s_L0_040/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "数数真好玩，我真棒。",
+        "imageFileId": "images/L0/s_L0_040/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_040/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_041",
+    "title": "太阳",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "天气",
+    "stars": 1,
+    "totalChars": 22,
+    "readTime": 1,
+    "tags": [
+      "天气",
+      "天体",
+      "认知"
+    ],
+    "charList": [
+      "上",
+      "亮",
+      "在",
+      "大",
+      "天",
+      "太",
+      "很",
+      "我",
+      "是",
+      "有",
+      "照",
+      "的",
+      "红",
+      "色",
+      "身",
+      "阳"
+    ],
+    "newCharsHint": [
+      "太",
+      "阳",
+      "亮"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "天上有太阳。",
+        "imageFileId": "images/L0/s_L0_041/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "太阳是红色的。",
+        "imageFileId": "images/L0/s_L0_041/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "太阳很大很亮，照在我身上。",
+        "imageFileId": "images/L0/s_L0_041/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_041/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_042",
+    "title": "月亮",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "天气",
+    "stars": 1,
+    "totalChars": 21,
+    "readTime": 1,
+    "tags": [
+      "天气",
+      "天体",
+      "认知"
+    ],
+    "charList": [
+      "上",
+      "亮",
+      "像",
+      "天",
+      "好",
+      "小",
+      "弯",
+      "是",
+      "月",
+      "有",
+      "白",
+      "的",
+      "看",
+      "真",
+      "船",
+      "色"
+    ],
+    "newCharsHint": [
+      "月",
+      "亮",
+      "弯",
+      "像"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "天上有月亮。",
+        "imageFileId": "images/L0/s_L0_042/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "月亮是白色的。",
+        "imageFileId": "images/L0/s_L0_042/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "月亮弯弯像小船，真好看。",
+        "imageFileId": "images/L0/s_L0_042/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_042/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_043",
+    "title": "小星星",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "天气",
+    "stars": 1,
+    "totalChars": 23,
+    "readTime": 1,
+    "tags": [
+      "天气",
+      "天体",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "上",
+      "多",
+      "天",
+      "好",
+      "很",
+      "我",
+      "星",
+      "有",
+      "爱",
+      "看",
+      "真",
+      "闪"
+    ],
+    "newCharsHint": [
+      "星",
+      "闪"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "天上有很多星星。",
+        "imageFileId": "images/L0/s_L0_043/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "星星一闪一闪。",
+        "imageFileId": "images/L0/s_L0_043/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "星星真好看，我爱看星星。",
+        "imageFileId": "images/L0/s_L0_043/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_043/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_044",
+    "title": "下雨了",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "天气",
+    "stars": 1,
+    "totalChars": 23,
+    "readTime": 1,
+    "tags": [
+      "天气",
+      "下雨",
+      "认知"
+    ],
+    "charList": [
+      "上",
+      "下",
+      "了",
+      "从",
+      "伞",
+      "出",
+      "别",
+      "天",
+      "小",
+      "心",
+      "我",
+      "打",
+      "来",
+      "水",
+      "淋",
+      "湿",
+      "要",
+      "门",
+      "雨"
+    ],
+    "newCharsHint": [
+      "雨",
+      "伞"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "天上下雨了。",
+        "imageFileId": "images/L0/s_L0_044/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "雨水从天上下来。",
+        "imageFileId": "images/L0/s_L0_044/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "我要打伞出门，小心别淋湿。",
+        "imageFileId": "images/L0/s_L0_044/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_044/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_045",
+    "title": "下雪了",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "天气",
+    "stars": 1,
+    "totalChars": 23,
+    "readTime": 1,
+    "tags": [
+      "天气",
+      "下雪",
+      "认知"
+    ],
+    "charList": [
+      "上",
+      "下",
+      "了",
+      "从",
+      "天",
+      "好",
+      "是",
+      "来",
+      "玩",
+      "白",
+      "的",
+      "看",
+      "真",
+      "色",
+      "花",
+      "雪"
+    ],
+    "newCharsHint": [
+      "雪"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "天上下雪了。",
+        "imageFileId": "images/L0/s_L0_045/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "雪花从天上下来。",
+        "imageFileId": "images/L0/s_L0_045/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "雪是白色的，真好看真好玩。",
+        "imageFileId": "images/L0/s_L0_045/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_045/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_046",
+    "title": "小汽车",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "交通工具",
+    "stars": 1,
+    "totalChars": 24,
+    "readTime": 1,
+    "tags": [
+      "交通",
+      "汽车",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "上",
+      "喜",
+      "在",
+      "小",
+      "得",
+      "快",
+      "我",
+      "是",
+      "欢",
+      "汽",
+      "真",
+      "跑",
+      "路",
+      "车",
+      "辆",
+      "这"
+    ],
+    "newCharsHint": [
+      "汽",
+      "车",
+      "路",
+      "快"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是一辆小汽车。",
+        "imageFileId": "images/L0/s_L0_046/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "汽车在路上跑。",
+        "imageFileId": "images/L0/s_L0_046/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "汽车跑得真快，我喜欢汽车。",
+        "imageFileId": "images/L0/s_L0_046/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_046/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_047",
+    "title": "大飞机",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "交通工具",
+    "stars": 1,
+    "totalChars": 22,
+    "readTime": 1,
+    "tags": [
+      "交通",
+      "飞机",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "上",
+      "厉",
+      "在",
+      "大",
+      "天",
+      "好",
+      "害",
+      "得",
+      "是",
+      "机",
+      "架",
+      "真",
+      "这",
+      "飞",
+      "高"
+    ],
+    "newCharsHint": [
+      "飞",
+      "机",
+      "架"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是一架大飞机。",
+        "imageFileId": "images/L0/s_L0_047/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "飞机在天上飞。",
+        "imageFileId": "images/L0/s_L0_047/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "飞机飞得好高，真厉害。",
+        "imageFileId": "images/L0/s_L0_047/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_047/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_048",
+    "title": "火车",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "交通工具",
+    "stars": 1,
+    "totalChars": 21,
+    "readTime": 1,
+    "tags": [
+      "交通",
+      "火车",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "列",
+      "呜",
+      "大",
+      "很",
+      "得",
+      "快",
+      "是",
+      "火",
+      "真",
+      "跑",
+      "车",
+      "这",
+      "长"
+    ],
+    "newCharsHint": [
+      "火",
+      "列",
+      "长"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是一列火车。",
+        "imageFileId": "images/L0/s_L0_048/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "火车很长很大。",
+        "imageFileId": "images/L0/s_L0_048/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "火车跑得真快，呜呜呜。",
+        "imageFileId": "images/L0/s_L0_048/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_048/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_049",
+    "title": "小船",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "交通工具",
+    "stars": 1,
+    "totalChars": 22,
+    "readTime": 1,
+    "tags": [
+      "交通",
+      "船",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "上",
+      "喜",
+      "在",
+      "好",
+      "小",
+      "我",
+      "是",
+      "条",
+      "欢",
+      "水",
+      "游",
+      "看",
+      "真",
+      "船",
+      "这"
+    ],
+    "newCharsHint": [
+      "船"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是一条小船。",
+        "imageFileId": "images/L0/s_L0_049/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "小船在水上游。",
+        "imageFileId": "images/L0/s_L0_049/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "小船真好看，我喜欢小船。",
+        "imageFileId": "images/L0/s_L0_049/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_049/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_050",
+    "title": "大公交车",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "交通工具",
+    "stars": 1,
+    "totalChars": 23,
+    "readTime": 1,
+    "tags": [
+      "交通",
+      "公交车",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "上",
+      "交",
+      "公",
+      "坐",
+      "大",
+      "学",
+      "开",
+      "很",
+      "心",
+      "我",
+      "是",
+      "真",
+      "车",
+      "辆",
+      "这"
+    ],
+    "newCharsHint": [
+      "公",
+      "交",
+      "坐"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "这是一辆大公交车。",
+        "imageFileId": "images/L0/s_L0_050/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "公交车很大。",
+        "imageFileId": "images/L0/s_L0_050/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "我坐公交车上学，真开心。",
+        "imageFileId": "images/L0/s_L0_050/p3.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_050/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_051",
+    "title": "大米",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "食物饮品",
+    "stars": 1,
+    "totalChars": 11,
+    "readTime": 1,
+    "tags": [
+      "食物",
+      "认知"
+    ],
+    "charList": [
+      "米",
+      "大",
+      "白",
+      "好",
+      "吃"
+    ],
+    "newCharsHint": [
+      "米"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "米",
+        "imageFileId": "images/L0/s_L0_051/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "大米",
+        "imageFileId": "images/L0/s_L0_051/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "白米饭",
+        "imageFileId": "images/L0/s_L0_051/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "白米饭好吃",
+        "imageFileId": "images/L0/s_L0_051/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_051/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_052",
+    "title": "白菜",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "食物饮品",
+    "stars": 1,
+    "totalChars": 11,
+    "readTime": 1,
+    "tags": [
+      "食物",
+      "认知"
+    ],
+    "charList": [
+      "菜",
+      "白",
+      "大",
+      "好",
+      "吃"
+    ],
+    "newCharsHint": [
+      "菜"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "菜",
+        "imageFileId": "images/L0/s_L0_052/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "白菜",
+        "imageFileId": "images/L0/s_L0_052/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "大白菜",
+        "imageFileId": "images/L0/s_L0_052/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "大白菜好吃",
+        "imageFileId": "images/L0/s_L0_052/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_052/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_053",
+    "title": "红苹果",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "食物饮品",
+    "stars": 1,
+    "totalChars": 13,
+    "readTime": 1,
+    "tags": [
+      "食物",
+      "认知"
+    ],
+    "charList": [
+      "果",
+      "苹",
+      "红",
+      "大",
+      "好",
+      "吃"
+    ],
+    "newCharsHint": [
+      "苹",
+      "果"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "果",
+        "imageFileId": "images/L0/s_L0_053/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "苹果",
+        "imageFileId": "images/L0/s_L0_053/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "红苹果",
+        "imageFileId": "images/L0/s_L0_053/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "红苹果好吃",
+        "imageFileId": "images/L0/s_L0_053/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_053/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_054",
+    "title": "西瓜",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "食物饮品",
+    "stars": 1,
+    "totalChars": 11,
+    "readTime": 1,
+    "tags": [
+      "食物",
+      "认知"
+    ],
+    "charList": [
+      "瓜",
+      "西",
+      "大",
+      "甜"
+    ],
+    "newCharsHint": [
+      "瓜",
+      "西"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "瓜",
+        "imageFileId": "images/L0/s_L0_054/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "西瓜",
+        "imageFileId": "images/L0/s_L0_054/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "大西瓜",
+        "imageFileId": "images/L0/s_L0_054/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "大西瓜甜",
+        "imageFileId": "images/L0/s_L0_054/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_054/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_055",
+    "title": "鸡蛋",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "食物饮品",
+    "stars": 1,
+    "totalChars": 12,
+    "readTime": 1,
+    "tags": [
+      "食物",
+      "认知"
+    ],
+    "charList": [
+      "蛋",
+      "鸡",
+      "好",
+      "吃",
+      "一"
+    ],
+    "newCharsHint": [
+      "蛋",
+      "鸡"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "蛋",
+        "imageFileId": "images/L0/s_L0_055/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "鸡蛋",
+        "imageFileId": "images/L0/s_L0_055/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "一个鸡蛋",
+        "imageFileId": "images/L0/s_L0_055/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "一个鸡蛋好吃",
+        "imageFileId": "images/L0/s_L0_055/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_055/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_056",
+    "title": "小鸟",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "动物名称",
+    "stars": 1,
+    "totalChars": 11,
+    "readTime": 1,
+    "tags": [
+      "动物",
+      "认知"
+    ],
+    "charList": [
+      "鸟",
+      "小",
+      "飞",
+      "天"
+    ],
+    "newCharsHint": [
+      "鸟"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "鸟",
+        "imageFileId": "images/L0/s_L0_056/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "小鸟",
+        "imageFileId": "images/L0/s_L0_056/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "小鸟飞",
+        "imageFileId": "images/L0/s_L0_056/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "小鸟飞上天",
+        "imageFileId": "images/L0/s_L0_056/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_056/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_057",
+    "title": "大牛",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "动物名称",
+    "stars": 1,
+    "totalChars": 11,
+    "readTime": 1,
+    "tags": [
+      "动物",
+      "认知"
+    ],
+    "charList": [
+      "牛",
+      "大",
+      "小",
+      "一头"
+    ],
+    "newCharsHint": [
+      "牛"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "牛",
+        "imageFileId": "images/L0/s_L0_057/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "大牛",
+        "imageFileId": "images/L0/s_L0_057/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "一头大牛",
+        "imageFileId": "images/L0/s_L0_057/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "大牛小牛一起走",
+        "imageFileId": "images/L0/s_L0_057/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_057/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_058",
+    "title": "白马",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "动物名称",
+    "stars": 1,
+    "totalChars": 12,
+    "readTime": 1,
+    "tags": [
+      "动物",
+      "认知"
+    ],
+    "charList": [
+      "马",
+      "白",
+      "大",
+      "跑",
+      "快"
+    ],
+    "newCharsHint": [
+      "马"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "马",
+        "imageFileId": "images/L0/s_L0_058/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "白马",
+        "imageFileId": "images/L0/s_L0_058/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "大白马",
+        "imageFileId": "images/L0/s_L0_058/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "大白马快跑",
+        "imageFileId": "images/L0/s_L0_058/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_058/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_059",
+    "title": "小猪",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "动物名称",
+    "stars": 1,
+    "totalChars": 12,
+    "readTime": 1,
+    "tags": [
+      "动物",
+      "认知"
+    ],
+    "charList": [
+      "猪",
+      "小",
+      "胖",
+      "吃",
+      "饭"
+    ],
+    "newCharsHint": [
+      "猪"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "猪",
+        "imageFileId": "images/L0/s_L0_059/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "小猪",
+        "imageFileId": "images/L0/s_L0_059/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "胖小猪",
+        "imageFileId": "images/L0/s_L0_059/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "胖小猪吃饭",
+        "imageFileId": "images/L0/s_L0_059/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_059/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_060",
+    "title": "小白兔",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "动物名称",
+    "stars": 1,
+    "totalChars": 13,
+    "readTime": 1,
+    "tags": [
+      "动物",
+      "认知"
+    ],
+    "charList": [
+      "兔",
+      "小",
+      "白",
+      "跳",
+      "草"
+    ],
+    "newCharsHint": [
+      "兔"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "兔",
+        "imageFileId": "images/L0/s_L0_060/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "小兔",
+        "imageFileId": "images/L0/s_L0_060/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "小白兔",
+        "imageFileId": "images/L0/s_L0_060/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "小白兔吃草",
+        "imageFileId": "images/L0/s_L0_060/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_060/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_061",
+    "title": "大头",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "身体部位",
+    "stars": 1,
+    "totalChars": 10,
+    "readTime": 1,
+    "tags": [
+      "身体",
+      "认知"
+    ],
+    "charList": [
+      "头",
+      "大",
+      "小",
+      "脑"
+    ],
+    "newCharsHint": [
+      "头"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "头",
+        "imageFileId": "images/L0/s_L0_061/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "大头",
+        "imageFileId": "images/L0/s_L0_061/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "大头小头",
+        "imageFileId": "images/L0/s_L0_061/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "大头有大脑",
+        "imageFileId": "images/L0/s_L0_061/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_061/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_062",
+    "title": "小手",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "身体部位",
+    "stars": 1,
+    "totalChars": 11,
+    "readTime": 1,
+    "tags": [
+      "身体",
+      "认知"
+    ],
+    "charList": [
+      "手",
+      "小",
+      "大",
+      "拍",
+      "手"
+    ],
+    "newCharsHint": [
+      "手"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "手",
+        "imageFileId": "images/L0/s_L0_062/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "小手",
+        "imageFileId": "images/L0/s_L0_062/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "大手小手",
+        "imageFileId": "images/L0/s_L0_062/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "小手拍拍手",
+        "imageFileId": "images/L0/s_L0_062/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_062/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_063",
+    "title": "眼睛",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "身体部位",
+    "stars": 1,
+    "totalChars": 13,
+    "readTime": 1,
+    "tags": [
+      "身体",
+      "认知"
+    ],
+    "charList": [
+      "眼",
+      "睛",
+      "大",
+      "亮",
+      "看"
+    ],
+    "newCharsHint": [
+      "眼",
+      "睛"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "眼",
+        "imageFileId": "images/L0/s_L0_063/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "眼睛",
+        "imageFileId": "images/L0/s_L0_063/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "大眼睛",
+        "imageFileId": "images/L0/s_L0_063/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "大眼睛看看",
+        "imageFileId": "images/L0/s_L0_063/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_063/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_064",
+    "title": "小口",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "身体部位",
+    "stars": 1,
+    "totalChars": 11,
+    "readTime": 1,
+    "tags": [
+      "身体",
+      "认知"
+    ],
+    "charList": [
+      "口",
+      "小",
+      "大",
+      "吃",
+      "饭"
+    ],
+    "newCharsHint": [
+      "口"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "口",
+        "imageFileId": "images/L0/s_L0_064/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "小口",
+        "imageFileId": "images/L0/s_L0_064/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "大口大口",
+        "imageFileId": "images/L0/s_L0_064/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "大口大口吃饭",
+        "imageFileId": "images/L0/s_L0_064/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_064/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_065",
+    "title": "开心",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "情绪表达",
+    "stars": 1,
+    "totalChars": 12,
+    "readTime": 1,
+    "tags": [
+      "情绪",
+      "认知"
+    ],
+    "charList": [
+      "心",
+      "开",
+      "好",
+      "笑",
+      "哈"
+    ],
+    "newCharsHint": [
+      "心",
+      "开"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "心",
+        "imageFileId": "images/L0/s_L0_065/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "开心",
+        "imageFileId": "images/L0/s_L0_065/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "好开心",
+        "imageFileId": "images/L0/s_L0_065/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "哈哈好开心",
+        "imageFileId": "images/L0/s_L0_065/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_065/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_066",
+    "title": "大山",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "自然景物",
+    "stars": 1,
+    "totalChars": 11,
+    "readTime": 1,
+    "tags": [
+      "自然",
+      "认知"
+    ],
+    "charList": [
+      "山",
+      "大",
+      "高",
+      "上",
+      "好"
+    ],
+    "newCharsHint": [
+      "山"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "山",
+        "imageFileId": "images/L0/s_L0_066/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "大山",
+        "imageFileId": "images/L0/s_L0_066/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "高高的山",
+        "imageFileId": "images/L0/s_L0_066/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "上山好好看",
+        "imageFileId": "images/L0/s_L0_066/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_066/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_067",
+    "title": "喝水",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "自然景物",
+    "stars": 1,
+    "totalChars": 11,
+    "readTime": 1,
+    "tags": [
+      "自然",
+      "认知"
+    ],
+    "charList": [
+      "水",
+      "好",
+      "喝",
+      "清",
+      "凉"
+    ],
+    "newCharsHint": [
+      "水"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "水",
+        "imageFileId": "images/L0/s_L0_067/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "好水",
+        "imageFileId": "images/L0/s_L0_067/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "清凉的水",
+        "imageFileId": "images/L0/s_L0_067/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "好水好好喝",
+        "imageFileId": "images/L0/s_L0_067/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_067/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_068",
+    "title": "白云",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "自然景物",
+    "stars": 1,
+    "totalChars": 13,
+    "readTime": 1,
+    "tags": [
+      "自然",
+      "认知"
+    ],
+    "charList": [
+      "云",
+      "白",
+      "大",
+      "天",
+      "飞"
+    ],
+    "newCharsHint": [
+      "云"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "云",
+        "imageFileId": "images/L0/s_L0_068/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "白云",
+        "imageFileId": "images/L0/s_L0_068/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "大白云",
+        "imageFileId": "images/L0/s_L0_068/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "白云在天上",
+        "imageFileId": "images/L0/s_L0_068/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_068/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_069",
+    "title": "大风",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "自然景物",
+    "stars": 1,
+    "totalChars": 12,
+    "readTime": 1,
+    "tags": [
+      "自然",
+      "认知"
+    ],
+    "charList": [
+      "风",
+      "大",
+      "小",
+      "吹"
+    ],
+    "newCharsHint": [
+      "风"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "风",
+        "imageFileId": "images/L0/s_L0_069/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "大风",
+        "imageFileId": "images/L0/s_L0_069/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "大风吹",
+        "imageFileId": "images/L0/s_L0_069/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "大风大风吹",
+        "imageFileId": "images/L0/s_L0_069/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_069/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_070",
+    "title": "红花",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "自然景物",
+    "stars": 1,
+    "totalChars": 13,
+    "readTime": 1,
+    "tags": [
+      "自然",
+      "认知"
+    ],
+    "charList": [
+      "花",
+      "红",
+      "好",
+      "看",
+      "一朵"
+    ],
+    "newCharsHint": [
+      "花"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "花",
+        "imageFileId": "images/L0/s_L0_070/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "红花",
+        "imageFileId": "images/L0/s_L0_070/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "一朵红花",
+        "imageFileId": "images/L0/s_L0_070/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "红花好好看",
+        "imageFileId": "images/L0/s_L0_070/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_070/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_071",
+    "title": "红色",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "颜色形状",
+    "stars": 1,
+    "totalChars": 12,
+    "readTime": 1,
+    "tags": [
+      "颜色",
+      "认知"
+    ],
+    "charList": [
+      "红",
+      "色",
+      "花",
+      "苹果"
+    ],
+    "newCharsHint": [
+      "红"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "红",
+        "imageFileId": "images/L0/s_L0_071/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "红色",
+        "imageFileId": "images/L0/s_L0_071/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "红苹果",
+        "imageFileId": "images/L0/s_L0_071/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "红色红苹果",
+        "imageFileId": "images/L0/s_L0_071/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_071/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_072",
+    "title": "黄色",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "颜色形状",
+    "stars": 1,
+    "totalChars": 12,
+    "readTime": 1,
+    "tags": [
+      "颜色",
+      "认知"
+    ],
+    "charList": [
+      "黄",
+      "色",
+      "花",
+      "叶"
+    ],
+    "newCharsHint": [
+      "黄"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "黄",
+        "imageFileId": "images/L0/s_L0_072/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "黄色",
+        "imageFileId": "images/L0/s_L0_072/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "黄叶子",
+        "imageFileId": "images/L0/s_L0_072/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "黄色黄叶子",
+        "imageFileId": "images/L0/s_L0_072/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_072/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_073",
+    "title": "蓝色",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "颜色形状",
+    "stars": 1,
+    "totalChars": 11,
+    "readTime": 1,
+    "tags": [
+      "颜色",
+      "认知"
+    ],
+    "charList": [
+      "蓝",
+      "色",
+      "天",
+      "海"
+    ],
+    "newCharsHint": [
+      "蓝"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "蓝",
+        "imageFileId": "images/L0/s_L0_073/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "蓝色",
+        "imageFileId": "images/L0/s_L0_073/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "蓝蓝的天",
+        "imageFileId": "images/L0/s_L0_073/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "蓝天蓝色的海",
+        "imageFileId": "images/L0/s_L0_073/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_073/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_074",
+    "title": "绿色",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "颜色形状",
+    "stars": 1,
+    "totalChars": 12,
+    "readTime": 1,
+    "tags": [
+      "颜色",
+      "认知"
+    ],
+    "charList": [
+      "绿",
+      "色",
+      "草",
+      "叶"
+    ],
+    "newCharsHint": [
+      "绿"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "绿",
+        "imageFileId": "images/L0/s_L0_074/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "绿色",
+        "imageFileId": "images/L0/s_L0_074/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "绿草地",
+        "imageFileId": "images/L0/s_L0_074/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "绿色绿叶子",
+        "imageFileId": "images/L0/s_L0_074/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_074/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_075",
+    "title": "黑白",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "颜色形状",
+    "stars": 1,
+    "totalChars": 12,
+    "readTime": 1,
+    "tags": [
+      "颜色",
+      "认知"
+    ],
+    "charList": [
+      "黑",
+      "白",
+      "猫",
+      "狗"
+    ],
+    "newCharsHint": [
+      "黑",
+      "白"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "黑",
+        "imageFileId": "images/L0/s_L0_075/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "白",
+        "imageFileId": "images/L0/s_L0_075/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "黑猫白猫",
+        "imageFileId": "images/L0/s_L0_075/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "黑狗白狗",
+        "imageFileId": "images/L0/s_L0_075/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_075/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_076",
+    "title": "上下",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "方位空间",
+    "stars": 1,
+    "totalChars": 12,
+    "readTime": 1,
+    "tags": [
+      "方位",
+      "认知"
+    ],
+    "charList": [
+      "上",
+      "下",
+      "走",
+      "楼"
+    ],
+    "newCharsHint": [
+      "上",
+      "下"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "上",
+        "imageFileId": "images/L0/s_L0_076/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "下",
+        "imageFileId": "images/L0/s_L0_076/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "上上下下",
+        "imageFileId": "images/L0/s_L0_076/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "上楼下楼",
+        "imageFileId": "images/L0/s_L0_076/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_076/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_077",
+    "title": "左右",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "方位空间",
+    "stars": 1,
+    "totalChars": 12,
+    "readTime": 1,
+    "tags": [
+      "方位",
+      "认知"
+    ],
+    "charList": [
+      "左",
+      "右",
+      "手",
+      "看"
+    ],
+    "newCharsHint": [
+      "左",
+      "右"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "左",
+        "imageFileId": "images/L0/s_L0_077/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "右",
+        "imageFileId": "images/L0/s_L0_077/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "左手右手",
+        "imageFileId": "images/L0/s_L0_077/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "左看右看",
+        "imageFileId": "images/L0/s_L0_077/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_077/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_078",
+    "title": "前后",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "方位空间",
+    "stars": 1,
+    "totalChars": 12,
+    "readTime": 1,
+    "tags": [
+      "方位",
+      "认知"
+    ],
+    "charList": [
+      "前",
+      "后",
+      "走",
+      "面"
+    ],
+    "newCharsHint": [
+      "前",
+      "后"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "前",
+        "imageFileId": "images/L0/s_L0_078/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "后",
+        "imageFileId": "images/L0/s_L0_078/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "前面后面",
+        "imageFileId": "images/L0/s_L0_078/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "前走后走",
+        "imageFileId": "images/L0/s_L0_078/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_078/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_079",
+    "title": "里外",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "方位空间",
+    "stars": 1,
+    "totalChars": 12,
+    "readTime": 1,
+    "tags": [
+      "方位",
+      "认知"
+    ],
+    "charList": [
+      "里",
+      "外",
+      "门",
+      "进"
+    ],
+    "newCharsHint": [
+      "里",
+      "外"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "里",
+        "imageFileId": "images/L0/s_L0_079/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "外",
+        "imageFileId": "images/L0/s_L0_079/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "门里门外",
+        "imageFileId": "images/L0/s_L0_079/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "进里出外",
+        "imageFileId": "images/L0/s_L0_079/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_079/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_080",
+    "title": "中间",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "方位空间",
+    "stars": 1,
+    "totalChars": 11,
+    "readTime": 1,
+    "tags": [
+      "方位",
+      "认知"
+    ],
+    "charList": [
+      "中",
+      "间",
+      "在",
+      "站"
+    ],
+    "newCharsHint": [
+      "中",
+      "间"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "中",
+        "imageFileId": "images/L0/s_L0_080/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "中间",
+        "imageFileId": "images/L0/s_L0_080/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "在中间",
+        "imageFileId": "images/L0/s_L0_080/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "站在中间",
+        "imageFileId": "images/L0/s_L0_080/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_080/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_081",
+    "title": "一二三",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "数字数量",
+    "stars": 1,
+    "totalChars": 10,
+    "readTime": 1,
+    "tags": [
+      "数字",
+      "认知"
+    ],
+    "charList": [
+      "一",
+      "二",
+      "三"
+    ],
+    "newCharsHint": [
+      "一",
+      "二",
+      "三"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "一",
+        "imageFileId": "images/L0/s_L0_081/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "一二",
+        "imageFileId": "images/L0/s_L0_081/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "一二三",
+        "imageFileId": "images/L0/s_L0_081/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "一二三四",
+        "imageFileId": "images/L0/s_L0_081/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_081/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_082",
+    "title": "四五六",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "数字数量",
+    "stars": 1,
+    "totalChars": 10,
+    "readTime": 1,
+    "tags": [
+      "数字",
+      "认知"
+    ],
+    "charList": [
+      "四",
+      "五",
+      "六"
+    ],
+    "newCharsHint": [
+      "四",
+      "五",
+      "六"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "四",
+        "imageFileId": "images/L0/s_L0_082/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "四五",
+        "imageFileId": "images/L0/s_L0_082/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "四五六",
+        "imageFileId": "images/L0/s_L0_082/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "四五六七",
+        "imageFileId": "images/L0/s_L0_082/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_082/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_083",
+    "title": "七八九十",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "数字数量",
+    "stars": 1,
+    "totalChars": 10,
+    "readTime": 1,
+    "tags": [
+      "数字",
+      "认知"
+    ],
+    "charList": [
+      "七",
+      "八",
+      "九",
+      "十"
+    ],
+    "newCharsHint": [
+      "七",
+      "八",
+      "九",
+      "十"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "七",
+        "imageFileId": "images/L0/s_L0_083/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "七八",
+        "imageFileId": "images/L0/s_L0_083/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "七八九",
+        "imageFileId": "images/L0/s_L0_083/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "七八九十",
+        "imageFileId": "images/L0/s_L0_083/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_083/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_084",
+    "title": "一个",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "数字数量",
+    "stars": 1,
+    "totalChars": 14,
+    "readTime": 1,
+    "tags": [
+      "数字",
+      "认知"
+    ],
+    "charList": [
+      "个",
+      "一",
+      "两",
+      "苹果",
+      "鸡蛋"
+    ],
+    "newCharsHint": [
+      "个",
+      "两"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "个",
+        "imageFileId": "images/L0/s_L0_084/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "一个",
+        "imageFileId": "images/L0/s_L0_084/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "一个苹果",
+        "imageFileId": "images/L0/s_L0_084/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "两个大鸡蛋",
+        "imageFileId": "images/L0/s_L0_084/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_084/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_085",
+    "title": "多少",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "数字数量",
+    "stars": 1,
+    "totalChars": 12,
+    "readTime": 1,
+    "tags": [
+      "数字",
+      "认知"
+    ],
+    "charList": [
+      "多",
+      "少",
+      "一",
+      "好"
+    ],
+    "newCharsHint": [
+      "多",
+      "少"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "多",
+        "imageFileId": "images/L0/s_L0_085/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "少",
+        "imageFileId": "images/L0/s_L0_085/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "多多少少",
+        "imageFileId": "images/L0/s_L0_085/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "多好多好看",
+        "imageFileId": "images/L0/s_L0_085/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_085/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_086",
+    "title": "爸爸",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "家庭人物",
+    "stars": 1,
+    "totalChars": 12,
+    "readTime": 1,
+    "tags": [
+      "家庭",
+      "认知"
+    ],
+    "charList": [
+      "爸",
+      "好",
+      "高",
+      "大"
+    ],
+    "newCharsHint": [
+      "爸"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "爸",
+        "imageFileId": "images/L0/s_L0_086/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "爸爸",
+        "imageFileId": "images/L0/s_L0_086/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "好爸爸",
+        "imageFileId": "images/L0/s_L0_086/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "高高大大爸爸",
+        "imageFileId": "images/L0/s_L0_086/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_086/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_087",
+    "title": "妈妈",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "家庭人物",
+    "stars": 1,
+    "totalChars": 12,
+    "readTime": 1,
+    "tags": [
+      "家庭",
+      "认知"
+    ],
+    "charList": [
+      "妈",
+      "好",
+      "爱",
+      "亲"
+    ],
+    "newCharsHint": [
+      "妈"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "妈",
+        "imageFileId": "images/L0/s_L0_087/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "妈妈",
+        "imageFileId": "images/L0/s_L0_087/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "好妈妈",
+        "imageFileId": "images/L0/s_L0_087/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "亲爱的妈妈",
+        "imageFileId": "images/L0/s_L0_087/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_087/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_088",
+    "title": "哥哥",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "家庭人物",
+    "stars": 1,
+    "totalChars": 12,
+    "readTime": 1,
+    "tags": [
+      "家庭",
+      "认知"
+    ],
+    "charList": [
+      "哥",
+      "大",
+      "好",
+      "一起"
+    ],
+    "newCharsHint": [
+      "哥"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "哥",
+        "imageFileId": "images/L0/s_L0_088/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "哥哥",
+        "imageFileId": "images/L0/s_L0_088/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "大哥哥",
+        "imageFileId": "images/L0/s_L0_088/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "哥哥好大哥",
+        "imageFileId": "images/L0/s_L0_088/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_088/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_089",
+    "title": "姐姐",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "家庭人物",
+    "stars": 1,
+    "totalChars": 12,
+    "readTime": 1,
+    "tags": [
+      "家庭",
+      "认知"
+    ],
+    "charList": [
+      "姐",
+      "小",
+      "好",
+      "美"
+    ],
+    "newCharsHint": [
+      "姐"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "姐",
+        "imageFileId": "images/L0/s_L0_089/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "姐姐",
+        "imageFileId": "images/L0/s_L0_089/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "小姐姐",
+        "imageFileId": "images/L0/s_L0_089/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "美丽的姐姐",
+        "imageFileId": "images/L0/s_L0_089/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_089/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_090",
+    "title": "弟弟妹妹",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "家庭人物",
+    "stars": 1,
+    "totalChars": 12,
+    "readTime": 1,
+    "tags": [
+      "家庭",
+      "认知"
+    ],
+    "charList": [
+      "弟",
+      "妹",
+      "小",
+      "可爱"
+    ],
+    "newCharsHint": [
+      "弟",
+      "妹"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "弟",
+        "imageFileId": "images/L0/s_L0_090/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "妹",
+        "imageFileId": "images/L0/s_L0_090/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "小弟弟",
+        "imageFileId": "images/L0/s_L0_090/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "可爱妹妹",
+        "imageFileId": "images/L0/s_L0_090/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_090/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_091",
+    "title": "走跑",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "动作行为",
+    "stars": 1,
+    "totalChars": 12,
+    "readTime": 1,
+    "tags": [
+      "动作",
+      "认知"
+    ],
+    "charList": [
+      "走",
+      "跑",
+      "快",
+      "慢"
+    ],
+    "newCharsHint": [
+      "走",
+      "跑"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "走",
+        "imageFileId": "images/L0/s_L0_091/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "跑",
+        "imageFileId": "images/L0/s_L0_091/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "走走跑跑",
+        "imageFileId": "images/L0/s_L0_091/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "快跑慢走",
+        "imageFileId": "images/L0/s_L0_091/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_091/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_092",
+    "title": "飞坐",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "动作行为",
+    "stars": 1,
+    "totalChars": 12,
+    "readTime": 1,
+    "tags": [
+      "动作",
+      "认知"
+    ],
+    "charList": [
+      "飞",
+      "坐",
+      "起来",
+      "下来"
+    ],
+    "newCharsHint": [
+      "飞",
+      "坐"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "飞",
+        "imageFileId": "images/L0/s_L0_092/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "坐",
+        "imageFileId": "images/L0/s_L0_092/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "飞起来",
+        "imageFileId": "images/L0/s_L0_092/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "坐下来",
+        "imageFileId": "images/L0/s_L0_092/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_092/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_093",
+    "title": "看听",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "动作行为",
+    "stars": 1,
+    "totalChars": 14,
+    "readTime": 1,
+    "tags": [
+      "动作",
+      "认知"
+    ],
+    "charList": [
+      "看",
+      "听",
+      "书",
+      "歌"
+    ],
+    "newCharsHint": [
+      "看",
+      "听"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "看",
+        "imageFileId": "images/L0/s_L0_093/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "听",
+        "imageFileId": "images/L0/s_L0_093/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "看书",
+        "imageFileId": "images/L0/s_L0_093/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "看书听歌",
+        "imageFileId": "images/L0/s_L0_093/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_093/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_094",
+    "title": "吃喝",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "动作行为",
+    "stars": 1,
+    "totalChars": 13,
+    "readTime": 1,
+    "tags": [
+      "动作",
+      "认知"
+    ],
+    "charList": [
+      "吃",
+      "喝",
+      "饭",
+      "水"
+    ],
+    "newCharsHint": [
+      "吃",
+      "喝"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "吃",
+        "imageFileId": "images/L0/s_L0_094/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "喝",
+        "imageFileId": "images/L0/s_L0_094/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "吃饭",
+        "imageFileId": "images/L0/s_L0_094/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "吃饭喝水",
+        "imageFileId": "images/L0/s_L0_094/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_094/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_095",
+    "title": "读书",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "动作行为",
+    "stars": 1,
+    "totalChars": 13,
+    "readTime": 1,
+    "tags": [
+      "动作",
+      "认知"
+    ],
+    "charList": [
+      "读",
+      "书",
+      "写",
+      "字"
+    ],
+    "newCharsHint": [
+      "读",
+      "书"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "读",
+        "imageFileId": "images/L0/s_L0_095/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "读书",
+        "imageFileId": "images/L0/s_L0_095/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "读好书",
+        "imageFileId": "images/L0/s_L0_095/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "读书写字",
+        "imageFileId": "images/L0/s_L0_095/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_095/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_096",
+    "title": "大书",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "日常用品",
+    "stars": 1,
+    "totalChars": 13,
+    "readTime": 1,
+    "tags": [
+      "用品",
+      "认知"
+    ],
+    "charList": [
+      "书",
+      "大",
+      "好",
+      "看",
+      "一本"
+    ],
+    "newCharsHint": [
+      "书"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "书",
+        "imageFileId": "images/L0/s_L0_096/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "大书",
+        "imageFileId": "images/L0/s_L0_096/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "一本书",
+        "imageFileId": "images/L0/s_L0_096/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "大书好好看",
+        "imageFileId": "images/L0/s_L0_096/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_096/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_097",
+    "title": "小笔",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "日常用品",
+    "stars": 1,
+    "totalChars": 13,
+    "readTime": 1,
+    "tags": [
+      "用品",
+      "认知"
+    ],
+    "charList": [
+      "笔",
+      "小",
+      "写",
+      "字",
+      "好"
+    ],
+    "newCharsHint": [
+      "笔"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "笔",
+        "imageFileId": "images/L0/s_L0_097/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "小笔",
+        "imageFileId": "images/L0/s_L0_097/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "写字笔",
+        "imageFileId": "images/L0/s_L0_097/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "小笔写好字",
+        "imageFileId": "images/L0/s_L0_097/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_097/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_098",
+    "title": "白纸",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "日常用品",
+    "stars": 1,
+    "totalChars": 13,
+    "readTime": 1,
+    "tags": [
+      "用品",
+      "认知"
+    ],
+    "charList": [
+      "纸",
+      "白",
+      "好",
+      "画",
+      "一张"
+    ],
+    "newCharsHint": [
+      "纸"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "纸",
+        "imageFileId": "images/L0/s_L0_098/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "白纸",
+        "imageFileId": "images/L0/s_L0_098/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "一张白纸",
+        "imageFileId": "images/L0/s_L0_098/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "白纸画好画",
+        "imageFileId": "images/L0/s_L0_098/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_098/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_099",
+    "title": "开门",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "日常用品",
+    "stars": 1,
+    "totalChars": 13,
+    "readTime": 1,
+    "tags": [
+      "用品",
+      "认知"
+    ],
+    "charList": [
+      "门",
+      "大",
+      "开",
+      "关",
+      "进"
+    ],
+    "newCharsHint": [
+      "门"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "门",
+        "imageFileId": "images/L0/s_L0_099/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "大门",
+        "imageFileId": "images/L0/s_L0_099/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "开门关门",
+        "imageFileId": "images/L0/s_L0_099/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "进门开大门",
+        "imageFileId": "images/L0/s_L0_099/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_099/cover.jpg"
+  },
+  {
+    "storyId": "s_L0_100",
+    "title": "飞机",
+    "level": "L0",
+    "levelName": "认物",
+    "category": "交通工具",
+    "stars": 1,
+    "totalChars": 13,
+    "readTime": 1,
+    "tags": [
+      "交通",
+      "认知"
+    ],
+    "charList": [
+      "机",
+      "飞",
+      "大",
+      "上",
+      "天"
+    ],
+    "newCharsHint": [
+      "机"
+    ],
+    "pages": [
+      {
+        "pageNum": 1,
+        "text": "机",
+        "imageFileId": "images/L0/s_L0_100/p1.jpg"
+      },
+      {
+        "pageNum": 2,
+        "text": "飞机",
+        "imageFileId": "images/L0/s_L0_100/p2.jpg"
+      },
+      {
+        "pageNum": 3,
+        "text": "大飞机",
+        "imageFileId": "images/L0/s_L0_100/p3.jpg"
+      },
+      {
+        "pageNum": 4,
+        "text": "飞机飞上天",
+        "imageFileId": "images/L0/s_L0_100/p4.jpg"
+      }
+    ],
+    "coverFileId": "images/L0/s_L0_100/cover.jpg"
+  }
+]

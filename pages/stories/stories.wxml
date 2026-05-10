@@ -1,0 +1,68 @@
+<view class="page-container stories">
+  <!-- 下拉选择 -->
+  <view class="dropdown-wrap">
+    <view class="dropdown-trigger" bindtap="toggleDropdown">
+      <text class="dropdown-label">分类</text>
+      <view class="dropdown-value">
+        <text>{{filterOptions[filterIndex].label}}</text>
+        <text class="dropdown-arrow {{showDropdown ? 'open' : ''}}">▼</text>
+      </view>
+    </view>
+    <view class="dropdown-mask" wx:if="{{showDropdown}}" bindtap="toggleDropdown"></view>
+    <view class="dropdown-list {{showDropdown ? 'show' : ''}}">
+      <view class="dropdown-item {{filterIndex === index ? 'active' : ''}}"
+            wx:for="{{filterOptions}}" wx:key="index"
+            data-index="{{index}}" bindtap="onDropdownSelect">{{item.label}}</view>
+    </view>
+  </view>
+
+  <!-- 加载中提示 -->
+  <view class="loading-state" wx:if="{{loading}}">
+    <text class="loading-icon">🔍</text>
+    <text class="loading-text">正在全力搜寻小主人喜欢的绘本......</text>
+  </view>
+
+  <!-- 绘本列表 -->
+  <view class="story-list" wx:if="{{!loading}}">
+    <view class="story-card card" wx:for="{{filteredStories}}" wx:key="id"
+          style="border-left: 6rpx solid {{item.level === 'L1' ? '#4ECDC4' : (item.level === 'L2' ? '#45B7D1' : '#6C5CE7')}};"
+          bindtap="onStoryTap" data-id="{{item.id}}">
+      <view class="story-cover">
+        <image wx:if="{{item.cover}}" class="cover-img" src="{{item.cover}}" mode="aspectFill" />
+        <view wx:else class="cover-placeholder">📖</view>
+        <view class="cover-level tag tag-star">{{item.levelName}}</view>
+        <view class="cover-status" wx:if="{{item.statusLabel === '已完成'}}">✓</view>
+      </view>
+      <view class="story-info">
+        <view class="story-card-header">
+          <view class="story-title-area">
+            <text class="story-title">{{item.title}}</text>
+            <text class="story-theme" wx:if="{{item.theme}}">{{item.theme}}</text>
+          </view>
+          <view class="story-card-badges">
+            <text class="story-status-tag tag {{item.statusLabel === '已完成' ? 'tag-mastered' : 'tag-unread'}}">{{item.statusLabel}}</text>
+          </view>
+        </view>
+        <view class="story-card-footer">
+          <view class="story-char-info">
+            <text class="story-char-count">{{item.totalChars}}字</text>
+            <text class="story-new-count">{{item.newCharsCount}}新字</text>
+          </view>
+          <view class="story-progress-mini" wx:if="{{item.totalChars > 0}}">
+            <view class="progress-bar-mini">
+              <view class="progress-fill-mini" style="width: {{item.charProgress}}%"></view>
+            </view>
+            <text class="progress-text">{{item.charProgress}}%</text>
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 空状态 -->
+  <view class="empty-state" wx:if="{{!loading && filteredStories.length === 0}}">
+    <text class="empty-icon">📚</text>
+    <text class="empty-text">暂无匹配的绘本</text>
+  </view>
+  <view class="safe-bottom"></view>
+</view>

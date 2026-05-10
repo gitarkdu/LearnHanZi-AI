@@ -1,0 +1,35 @@
+/* 下拉选择 */
+.dropdown-wrap { position: relative; z-index: 10; }
+.dropdown-trigger { display: flex; align-items: center; padding: 16rpx 0 24rpx; gap: 16rpx; }
+.dropdown-label { font-size: 28rpx; color: var(--color-text-secondary); flex-shrink: 0; }
+.dropdown-value { display: flex; align-items: center; gap: 8rpx; padding: 12rpx 24rpx; background: var(--color-card); border: 1rpx solid var(--color-border); border-radius: var(--radius-btn); font-size: 28rpx; color: var(--color-text); }
+.dropdown-arrow { font-size: 20rpx; color: var(--color-text-secondary); transition: transform 0.2s; }
+.dropdown-arrow.open { transform: rotate(180deg); }
+.dropdown-mask { position: fixed; top: 0; left: 0; right: 0; bottom: 0; z-index: 9; }
+.dropdown-list { position: absolute; top: 100%; left: 0; right: 0; background: var(--color-card); border: 1rpx solid var(--color-border); border-radius: 0 0 var(--radius-btn) var(--radius-btn); box-shadow: 0 8rpx 24rpx rgba(0,0,0,0.1); max-height: 0; overflow: hidden; transition: max-height 0.25s ease; z-index: 11; }
+.dropdown-list.show { max-height: 600rpx; overflow-y: auto; }
+.dropdown-item { padding: 20rpx 24rpx; font-size: 28rpx; color: var(--color-text); border-bottom: 1rpx solid var(--color-border); }
+.dropdown-item:last-child { border-bottom: none; }
+.dropdown-item.active { color: var(--color-primary); font-weight: bold; background: rgba(255,107,107,0.06); }
+.poem-list { display: flex; flex-direction: column; gap: 20rpx; }
+.poem-card { transition: transform 0.2s; }
+.poem-card:active { transform: scale(0.98); }
+.poem-card-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 16rpx; }
+.poem-title { font-size: 32rpx; font-weight: bold; color: var(--color-text); display: block; }
+.poem-author { font-size: 24rpx; color: var(--color-text-secondary); margin-top: 4rpx; display: block; }
+.poem-card-badges { display: flex; align-items: center; gap: 8rpx; }
+.poem-status-tag { font-size: 22rpx; }
+.tag-unread { background: rgba(99,110,114,0.1); color: var(--color-text-secondary); }
+.tag-learned { background: rgba(255,107,107,0.1); color: var(--color-primary); }
+.tag-mastered { background: rgba(78,205,196,0.15); color: var(--color-secondary); font-weight: bold; }
+.poem-preview { background: rgba(255,107,107,0.04); border-radius: 12rpx; padding: 16rpx 20rpx; margin-bottom: 16rpx; }
+.preview-text { font-size: 28rpx; color: var(--color-text); line-height: 1.8; }
+.poem-card-footer { display: flex; justify-content: space-between; align-items: center; font-size: 22rpx; color: var(--color-text-secondary); }
+.poem-char-info { display: flex; gap: 16rpx; font-size: 22rpx; color: var(--color-text-secondary); }
+.poem-new-count { color: var(--color-primary); font-weight: bold; }
+.poem-progress-mini { display: flex; align-items: center; gap: 8rpx; }
+.progress-bar-mini { width: 80rpx; height: 8rpx; background: var(--color-border); border-radius: 4rpx; overflow: hidden; }
+.progress-fill-mini { height: 100%; background: var(--color-secondary); border-radius: 4rpx; transition: width 0.3s; }
+.progress-text { font-size: 20rpx; color: var(--color-text-secondary); }
+@media (min-width: 600px) { .poem-list { display: grid; grid-template-columns: 1fr 1fr; gap: 28rpx; } }
+@media (min-width: 900px) { .poem-list { grid-template-columns: 1fr 1fr 1fr; } }

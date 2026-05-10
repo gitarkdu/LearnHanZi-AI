@@ -1,0 +1,1 @@
+Component({ properties: { char: { type: String, value: '' }, pinyin: { type: String, value: '' }, words: { type: Array, value: [] }, flipped: { type: Boolean, value: false } }, methods: { onFlip() { this.triggerEvent('flip', { char: this.data.char }); } } });

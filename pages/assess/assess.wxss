@@ -1,0 +1,460 @@
+/* ========== 数学验证弹窗 ========== */
+.math-verify-mask { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; z-index: 999; }
+.math-verify-card { width: 560rpx; background: #fff; border-radius: 24rpx; padding: 48rpx 40rpx; box-shadow: 0 8rpx 32rpx rgba(0,0,0,0.15); }
+.math-verify-title { font-size: 34rpx; font-weight: bold; text-align: center; margin-bottom: 36rpx; color: #333; }
+.math-verify-problem { background: #E8F8F0; border-radius: 16rpx; padding: 28rpx; text-align: center; margin-bottom: 32rpx; }
+.math-num { font-size: 56rpx; font-weight: bold; color: #2D6A4F; }
+.math-op { font-size: 48rpx; font-weight: bold; color: #333; margin: 0 12rpx; }
+.math-verify-row { display: flex; align-items: center; gap: 16rpx; }
+.math-verify-input { flex: 1; height: 80rpx; line-height: 80rpx; box-sizing: border-box; border: 2rpx solid #ddd; border-radius: 12rpx; padding: 0 24rpx; font-size: 30rpx; }
+.math-verify-btn { height: 80rpx; line-height: 80rpx; padding: 0 36rpx; background: #E17055; color: #fff; border-radius: 12rpx; font-size: 30rpx; font-weight: bold; border: none; }
+.math-verify-btn::after { border: none; }
+
+/* ========== 通用测评样式 ========== */
+.assess-info { margin-bottom: 16rpx; }
+.assess-info-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12rpx; }
+.assess-count { font-size: 26rpx; color: var(--color-text-secondary); }
+.count-num { color: var(--color-primary); font-weight: bold; font-size: 32rpx; }
+.assess-page-text { font-size: 22rpx; color: var(--color-text-secondary); }
+.progress-bar { width: 100%; height: 12rpx; background: #F0F0F0; border-radius: 6rpx; overflow: hidden; }
+.progress-fill { height: 100%; background: var(--color-secondary); border-radius: 6rpx; transition: width 0.3s ease; }
+.progress-bar.small { height: 8rpx; }
+.grade-progress { display: flex; align-items: center; gap: 12rpx; margin-top: 12rpx; }
+.grade-label { font-size: 22rpx; color: var(--color-primary); font-weight: bold; white-space: nowrap; }
+.grade-progress-text { font-size: 22rpx; color: var(--color-text-secondary); white-space: nowrap; }
+.assess-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12rpx; flex: 1; align-content: center; }
+.char-cell { aspect-ratio: 1; display: flex; align-items: center; justify-content: center; background: var(--color-card); border-radius: 12rpx; box-shadow: 0 2rpx 8rpx rgba(0,0,0,0.06); transition: all 0.2s ease; }
+.char-cell:active { transform: scale(0.92); }
+.char-cell.known { background: rgba(78,205,196,0.15); border: 2rpx solid var(--color-secondary); }
+.char-cell.known .char-text { color: var(--color-secondary); }
+.char-text { font-size: 48rpx; font-weight: bold; color: var(--color-text); }
+.assess-footer { display: flex; flex-direction: column; gap: 12rpx; padding: 12rpx 0; }
+.footer-nav { display: flex; align-items: center; justify-content: space-between; }
+.page-info { font-size: 26rpx; color: var(--color-text-secondary); }
+.btn.disabled { opacity: 0.4; }
+
+/* ========== 1. 年级选择视图 ========== */
+.select-view {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32rpx 24rpx;
+  flex: 1;
+}
+.select-header {
+  text-align: center;
+  margin-bottom: 40rpx;
+}
+.select-title {
+  display: block;
+  font-size: 40rpx;
+  font-weight: bold;
+  color: var(--color-text);
+  margin-bottom: 12rpx;
+}
+.select-desc {
+  display: block;
+  font-size: 24rpx;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+.grade-options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20rpx;
+  width: 100%;
+  max-width: 600rpx;
+  margin-bottom: 48rpx;
+}
+.grade-option-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-card);
+  border-radius: var(--radius-card);
+  padding: 32rpx 20rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0,0,0,0.06);
+  border: 3rpx solid transparent;
+  transition: all 0.2s ease;
+}
+.grade-option-card:active {
+  transform: scale(0.96);
+}
+.grade-option-card.active {
+  border-color: var(--color-primary);
+  background: rgba(255,107,107,0.08);
+}
+.grade-option-name {
+  font-size: 30rpx;
+  font-weight: bold;
+  color: var(--color-text);
+  margin-bottom: 8rpx;
+}
+.grade-option-count {
+  font-size: 22rpx;
+  color: var(--color-text-secondary);
+}
+.select-footer {
+  width: 100%;
+  max-width: 600rpx;
+}
+.btn-outline {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 2rpx solid var(--color-primary);
+  color: var(--color-primary);
+  border-radius: var(--radius-btn, 16rpx);
+  padding: 20rpx 32rpx;
+  font-size: 28rpx;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+.btn-outline:active {
+  background: rgba(255,107,107,0.08);
+}
+.pause-btn {
+  padding: 4rpx 16rpx;
+  font-size: 22rpx;
+}
+
+/* ========== 2. 详细测评视图 ========== */
+.assess-view {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.assess-mode-tag {
+  display: inline-block;
+  font-size: 22rpx;
+  color: #fff;
+  background: var(--color-primary);
+  padding: 4rpx 16rpx;
+  border-radius: 20rpx;
+  font-weight: bold;
+}
+.assess-mode-tag.detail-tag {
+  background: var(--color-secondary);
+}
+.assess-grade-text {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: var(--color-text);
+}
+.quick-tip {
+  margin-bottom: 8rpx;
+}
+.quick-tip-text {
+  font-size: 22rpx;
+  color: var(--color-text-hint);
+}
+.assess-count-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8rpx;
+}
+.total-known-text {
+  font-size: 24rpx;
+  color: var(--color-text-secondary);
+}
+
+/* ========== 3. 详细测评视图 ========== */
+.detail-progress-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8rpx;
+}
+.detail-page-text {
+  font-size: 24rpx;
+  color: var(--color-text-secondary);
+}
+.detail-known-text {
+  font-size: 24rpx;
+  color: var(--color-text-secondary);
+}
+
+/* ========== 4. 结果报告视图 ========== */
+.report-view {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24rpx;
+}
+.report-summary {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: var(--color-card);
+  border-radius: var(--radius-card);
+  padding: 40rpx 24rpx;
+  margin-bottom: 24rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0,0,0,0.06);
+}
+.report-level-badge {
+  background: linear-gradient(135deg, var(--color-primary), #FF6B6B);
+  padding: 12rpx 40rpx;
+  border-radius: 40rpx;
+  margin-bottom: 20rpx;
+}
+.report-level-text {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #fff;
+}
+.report-total {
+  display: flex;
+  align-items: baseline;
+  margin-bottom: 12rpx;
+}
+.report-total-num {
+  font-size: 64rpx;
+  font-weight: bold;
+  color: var(--color-primary);
+  line-height: 1;
+}
+.report-total-unit {
+  font-size: 28rpx;
+  color: var(--color-text-secondary);
+  margin-left: 8rpx;
+}
+.report-desc {
+  font-size: 24rpx;
+  color: var(--color-text-secondary);
+  text-align: center;
+  line-height: 1.6;
+}
+
+/* 推荐学习起点 */
+.report-recommend {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--color-card);
+  border-radius: var(--radius-card);
+  padding: 24rpx 28rpx;
+  margin-bottom: 24rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0,0,0,0.06);
+  border-left: 6rpx solid var(--color-primary);
+}
+.recommend-label {
+  font-size: 26rpx;
+  color: var(--color-text-secondary);
+}
+.recommend-grade {
+  background: rgba(255,107,107,0.1);
+  padding: 8rpx 24rpx;
+  border-radius: 20rpx;
+}
+.recommend-grade-text {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: var(--color-primary);
+}
+
+/* 各册掌握情况 */
+.report-grades {
+  background: var(--color-card);
+  border-radius: var(--radius-card);
+  padding: 24rpx;
+  margin-bottom: 32rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0,0,0,0.06);
+}
+.report-section-title {
+  display: block;
+  font-size: 28rpx;
+  font-weight: bold;
+  color: var(--color-text);
+  margin-bottom: 20rpx;
+}
+.grade-report-item {
+  padding: 16rpx 0;
+  border-bottom: 1rpx solid #F0F0F0;
+}
+.grade-report-item:last-child {
+  border-bottom: none;
+}
+.grade-report-item.recommend {
+  background: rgba(255,107,107,0.04);
+  margin: 0 -24rpx;
+  padding: 16rpx 24rpx;
+  border-radius: 8rpx;
+}
+.grade-report-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8rpx;
+}
+.grade-report-name {
+  font-size: 26rpx;
+  font-weight: bold;
+  color: var(--color-text);
+}
+.grade-report-status {
+  font-size: 22rpx;
+  padding: 2rpx 12rpx;
+  border-radius: 12rpx;
+  font-weight: bold;
+}
+.grade-report-status.status-pass {
+  color: #4ECDC4;
+  background: rgba(78,205,196,0.12);
+}
+.grade-report-status.status-good {
+  color: #52C41A;
+  background: rgba(82,196,26,0.12);
+}
+.grade-report-status.status-unknown {
+  color: #FF2D95;
+  background: rgba(255,45,149,0.12);
+}
+.grade-report-status.status-partial {
+  color: #FFB347;
+  background: rgba(255,179,71,0.12);
+}
+.grade-report-status.status-fail {
+  color: #FF6B6B;
+  background: rgba(255,107,107,0.12);
+}
+.grade-report-status.status-untested {
+  color: #999;
+  background: rgba(153,153,153,0.12);
+}
+.grade-report-count {
+  display: block;
+  text-align: right;
+  font-size: 22rpx;
+  color: var(--color-text-secondary);
+  margin-top: 4rpx;
+}
+
+/* 进度条颜色变体 */
+.progress-fill.progress-pass {
+  background: #4ECDC4;
+}
+.progress-fill.progress-good {
+  background: #52C41A;
+}
+.progress-fill.progress-unknown {
+  background: #FF2D95;
+}
+.progress-fill.progress-partial {
+  background: #FFB347;
+}
+.progress-fill.progress-fail {
+  background: #FF6B6B;
+}
+.progress-fill.progress-untested {
+  background: #CCC;
+}
+
+/* 操作按钮 */
+.report-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+  padding-bottom: 40rpx;
+}
+
+/* ========== 汉字详情底部弹出面板 ========== */
+.char-detail-mask {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 999;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+.char-detail-panel {
+  width: 100%;
+  max-width: 750rpx;
+  background: var(--color-card);
+  border-radius: 32rpx 32rpx 0 0;
+  padding: 32rpx 40rpx;
+  padding-bottom: calc(32rpx + env(safe-area-inset-bottom));
+  animation: slideUp 0.25s ease-out;
+}
+@keyframes slideUp {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+.char-detail-header {
+  text-align: center;
+  padding: 16rpx 0 24rpx;
+  border-bottom: 1rpx solid #F0F0F0;
+  margin-bottom: 24rpx;
+}
+.char-detail-char {
+  font-size: 96rpx;
+  font-weight: bold;
+  color: var(--color-text);
+}
+.char-detail-body {
+  margin-bottom: 24rpx;
+}
+.char-detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12rpx 0;
+}
+.char-detail-label {
+  font-size: 28rpx;
+  color: var(--color-text-secondary);
+}
+.char-detail-value {
+  font-size: 30rpx;
+  font-weight: bold;
+  color: var(--color-text);
+}
+.char-detail-close {
+  text-align: center;
+  padding-top: 16rpx;
+  border-top: 1rpx solid #F0F0F0;
+}
+.char-detail-close-text {
+  font-size: 28rpx;
+  color: var(--color-text-secondary);
+}
+.char-detail-words {
+  margin-top: 16rpx;
+}
+.char-detail-words-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+  margin-top: 8rpx;
+}
+.word-tag {
+  display: inline-block;
+  padding: 8rpx 20rpx;
+  background: rgba(78, 205, 196, 0.12);
+  color: #4ECDC4;
+  border-radius: 20rpx;
+  font-size: 26rpx;
+}
+
+/* ========== 响应式适配 ========== */
+@media (min-width: 600px) {
+  .char-text { font-size: 56rpx; }
+  .assess-grid { gap: 16rpx; }
+  .grade-options { max-width: 700rpx; gap: 24rpx; }
+  .grade-option-card { padding: 40rpx 24rpx; }
+  .select-footer { max-width: 700rpx; }
+  .report-summary { padding: 48rpx 32rpx; }
+  .report-total-num { font-size: 72rpx; }
+}
+@media (min-width: 900px) {
+  .char-text { font-size: 64rpx; }
+  .assess-grid { gap: 20rpx; }
+  .grade-options { grid-template-columns: repeat(3, 1fr); max-width: 800rpx; }
+  .select-footer { max-width: 800rpx; }
+  .report-view { padding: 32rpx; }
+}

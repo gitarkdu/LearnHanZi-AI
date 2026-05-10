@@ -1,0 +1,132 @@
+<view class="page-container poem-read">
+  <page-header showBack="{{false}}" bind:back="goBack">
+    <view slot="right"><text class="fav-btn" bindtap="toggleFav">{{isFav ? '★' : '☆'}}</text></view>
+  </page-header>
+  <learn-steps steps="{{steps}}" activeStep="{{activeStep}}" bind:stepchange="onStepChange" />
+
+  <!-- 读诗面板 -->
+  <view class="panel" wx:if="{{activeStep === 0}}">
+    <!-- 作者 -->
+    <view class="poem-display card">
+      <view class="poem-meta">
+        <text class="poem-title-text">{{poem.title}}</text>
+        <view class="poem-author-row">
+          <text class="poem-author-text">{{poem.dynasty}} · {{poem.author}}</text>
+        </view>
+        <view wx:if="{{poem.type}}" class="poem-type-tag tag">{{poem.type}}</view>
+      </view>
+      <!-- 诗句内容（每个字可点击发音，长按弹出详情） -->
+      <view class="poem-content">
+        <view class="poem-line {{index === highlightLineIdx ? 'highlight-line' : ''}}" wx:for="{{contentLines}}" wx:key="index">
+          <text wx:for="{{item}}" wx:key="charIdx" wx:for-item="ch" wx:for-index="charIdx"
+                class="poem-char {{ch.isPunc ? 'poem-punc' : (ch.known ? 'poem-char-known' : (ch.inDict ? 'poem-char-unknown' : 'poem-char-extra'))}}"
+                bindtap="{{ch.isPunc ? '' : 'onPoemCharTap'}}"
+                bindlongpress="{{ch.isPunc ? '' : 'onPoemCharLongPress'}}"
+                data-char="{{ch.char}}"
+                data-line-idx="{{index}}"
+                data-char-idx="{{charIdx}}">{{ch.char}}</text>
+        </view>
+      </view>
+      <!-- 统计 -->
+      <view class="poem-stats">
+        <text class="poem-stat-text">共{{totalCharCount}}字</text>
+        <text class="poem-stat-text poem-stat-unknown">不认识{{unknownCharCount}}字</text>
+      </view>
+      <!-- 操作按钮 -->
+      <view class="poem-actions">
+        <view class="btn btn-primary" bindtap="speakAll">🔊 朗读全诗</view>
+        <view class="btn btn-secondary" bindtap="onLearnDone">学完啦 ✓</view>
+      </view>
+    </view>
+    <view class="translation card" wx:if="{{showTranslation}}">
+      <text class="translation-title">译文</text>
+      <text class="translation-text">{{poem.translation}}</text>
+    </view>
+    <view class="btn btn-secondary btn-block" style="margin-top:16rpx;" bindtap="toggleTranslation">{{showTranslation ? '收起译文' : '查看译文'}}</view>
+  </view>
+
+  <!-- 识字面板（有生字时显示，步骤index=1） -->
+  <view class="panel" wx:if="{{activeStep === 1 && newChars.length > 0}}">
+    <view class="recognize-header">
+      <text class="recognize-title">本诗生字（共{{newChars.length}}个）</text>
+      <text class="recognize-stats">📊 {{markedCount}} 已认识 / {{newChars.length - markedCount}} 待学习</text>
+      <text class="recognize-desc" wx:if="{{markedCount === newChars.length && newChars.length > 0}}">🎉 全部生字都认识啦！</text>
+    </view>
+    <view class="char-cards-grid">
+      <view class="char-card-item {{markedChars[item] ? 'marked' : ''}}" wx:for="{{newChars}}" wx:key="*this" bindtap="onMarkChar" data-char="{{item}}">
+        <text class="char-card-pinyin">{{charInfoMap[item].pinyin || ''}}</text>
+        <text class="char-card-char">{{item}}</text>
+        <text class="char-card-word" wx:if="{{charInfoMap[item].words && charInfoMap[item].words.length > 0}}">{{charInfoMap[item].words[0]}}</text>
+        <view class="char-card-speak" catchtap="onSpeakChar" data-char="{{item}}">🔊</view>
+        <text class="char-card-check" wx:if="{{markedChars[item]}}">✓</text>
+      </view>
+    </view>
+    <view class="btn btn-primary btn-block" style="margin-top:24rpx;" bindtap="goToQuiz">记住啦！去闯关 →</view>
+  </view>
+
+  <!-- 闯关/玩诗面板（有生字时步骤index=2，无生字时步骤index=1） -->
+  <view class="panel" wx:if="{{(activeStep === 2 && newChars.length > 0) || (activeStep === 1 && newChars.length === 0)}}">
+    <view class="quiz-header">
+      <text class="quiz-title">{{newChars.length > 0 ? '诗词大闯关' : '玩诗'}}</text>
+      <text class="quiz-progress">第 {{quizIndex + 1}} / {{quizQuestions.length}} 题</text>
+    </view>
+    <view class="quiz-progress-bar">
+      <view class="progress-bar">
+        <view class="progress-fill" style="width: {{quizProgress}}%"></view>
+      </view>
+    </view>
+    <view class="quiz-question" wx:if="{{currentQuiz && !showQuizResult}}">
+      <text class="quiz-prompt" bindtap="replayQuizVoice">{{currentQuiz.prompt}}</text>
+      <view class="quiz-options">
+        <view class="quiz-option {{item.selected ? (item.correct ? 'correct' : 'wrong') : ''}}"
+              wx:for="{{currentQuiz.options}}" wx:key="text"
+              data-index="{{index}}" bindtap="onQuizAnswer">
+          <text class="option-text">{{item.text}}</text>
+        </view>
+      </view>
+    </view>
+    <view class="quiz-result" wx:if="{{showQuizResult}}">
+      <text class="result-icon">{{quizScore >= quizQuestions.length * 0.8 ? '🎉' : (quizScore >= quizQuestions.length * 0.5 ? '💪' : '📖')}}</text>
+      <text class="result-title">{{quizScore >= quizQuestions.length * 0.8 ? '太棒了！' : (quizScore >= quizQuestions.length * 0.5 ? '加油！' : '继续加油！')}}</text>
+      <text class="result-stars">获得 {{quizScore}} / {{quizQuestions.length}} 题正确</text>
+      <view class="result-actions">
+        <view class="btn btn-secondary" bindtap="retryQuiz">再闯一次</view>
+        <view class="btn btn-primary" bindtap="goBack">返回列表</view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 字详情弹窗 -->
+  <view class="char-detail-mask" wx:if="{{showCharDetail}}" bindtap="closeCharDetail">
+    <view class="char-detail-panel" catchtap="">
+      <view class="char-detail-header">
+        <text class="char-detail-char">{{charDetailInfo.char}}</text>
+      </view>
+      <view class="char-detail-body">
+        <view class="char-detail-row">
+          <text class="char-detail-label">拼音</text>
+          <text class="char-detail-value">{{charDetailInfo.pinyin}}</text>
+        </view>
+        <view class="char-detail-row">
+          <text class="char-detail-label">笔画</text>
+          <text class="char-detail-value">{{charDetailInfo.strokes}}</text>
+        </view>
+        <view class="char-detail-row" wx:if="{{charDetailInfo.grade}}">
+          <text class="char-detail-label">出自</text>
+          <text class="char-detail-value">{{charDetailInfo.grade}}</text>
+        </view>
+        <view wx:if="{{charDetailInfo.words.length > 0}}" class="char-detail-words">
+          <text class="char-detail-label">组词</text>
+          <view class="char-detail-words-list">
+            <text wx:for="{{charDetailInfo.words}}" wx:key="index" class="word-tag">{{item}}</text>
+          </view>
+        </view>
+      </view>
+      <view class="char-detail-close">
+        <text class="char-detail-close-text">关闭</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="safe-bottom"></view>
+</view>

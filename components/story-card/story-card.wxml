@@ -1,0 +1,21 @@
+<view class="story-card" bindtap="onTap">
+  <view class="story-cover">
+    <image wx:if="{{cover}}" class="cover-img" src="{{cover}}" mode="aspectFill" />
+    <view wx:else class="cover-placeholder">📖</view>
+    <view class="cover-level tag tag-star">{{levelName}}</view>
+    <view class="cover-badge" wx:if="{{statusLabel === '已完成'}}">✓</view>
+  </view>
+  <view class="story-info">
+    <view class="story-title">{{title}}</view>
+    <view class="story-meta">
+      <text class="meta-total">{{totalChars}}字</text>
+      <text class="meta-new" wx:if="{{newCharCount > 0}}">{{newCharCount}}新字</text>
+      <text class="meta-time">{{readTime}}分钟</text>
+    </view>
+    <view class="story-progress" wx:if="{{totalChars > 0}}">
+      <view class="progress-bar"><view class="progress-fill" style="width: {{charProgress}}%"></view></view>
+      <text class="progress-text">{{charProgress}}%</text>
+    </view>
+    <view class="story-status-tag tag {{statusLabel === '已完成' ? 'tag-done' : 'tag-new'}}" wx:if="{{statusLabel}}">{{statusLabel}}</view>
+  </view>
+</view>

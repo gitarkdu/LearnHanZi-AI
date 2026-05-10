@@ -1,0 +1,1 @@
+Component({ properties: { items: { type: Array, value: [] } }, methods: { onItemTap(e) { this.triggerEvent('itemtap', { key: e.currentTarget.dataset.key }); } } });

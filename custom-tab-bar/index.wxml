@@ -1,0 +1,19 @@
+<component>
+  <view class="tab-bar">
+    <view class="tab-item {{selected === 0 ? 'active' : ''}}" bindtap="switchTab" data-index="0" data-path="/pages/home/home">
+      <text class="tab-label">首页</text>
+    </view>
+    <view class="tab-item {{selected === 1 ? 'active' : ''}}" bindtap="switchTab" data-index="1" data-path="/pages/stories/stories">
+      <text class="tab-label">绘本</text>
+    </view>
+    <view class="tab-item {{selected === 2 ? 'active' : ''}}" bindtap="switchTab" data-index="2" data-path="/pages/poems/poems">
+      <text class="tab-label">古诗</text>
+    </view>
+    <view class="tab-item {{selected === 3 ? 'active' : ''}}" bindtap="switchTab" data-index="3" data-path="/pages/polyphone/polyphone">
+      <text class="tab-label">多音字</text>
+    </view>
+    <view class="tab-item {{selected === 4 ? 'active' : ''}}" bindtap="switchTab" data-index="4" data-path="/pages/profile/profile">
+      <text class="tab-label">我的</text>
+    </view>
+  </view>
+</component>

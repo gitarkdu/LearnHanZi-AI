@@ -1,0 +1,80 @@
+<view class="page-container review">
+  <!-- 空状态：暂无需要复习的字 -->
+  <view class="empty-state" wx:if="{{state === 'empty'}}">
+    <text class="empty-icon">🎉</text>
+    <text class="empty-title">太棒了，暂时没有需要复习的字！</text>
+    <text class="empty-desc">继续学习新的绘本和古诗吧，学过的字会自动加入复习队列。</text>
+    <view class="review-tips card">
+      <text class="tips-title">📚 复习小贴士</text>
+      <text class="tips-text">• 学过的字会在1天后需要第一次复习</text>
+      <text class="tips-text">• 每次答对，复习间隔会越来越长</text>
+      <text class="tips-text">• 连续答对7次，怪兽进化为精英！</text>
+      <text class="tips-text">• 逾期不复习，怪兽会退化哦 ⚠️</text>
+    </view>
+    <view class="btn btn-primary btn-block" style="margin-top:32rpx;" bindtap="goHome">返回首页</view>
+  </view>
+
+  <!-- 复习进行中 -->
+  <view wx:if="{{state === 'reviewing'}}">
+    <!-- 顶部进度 -->
+    <view class="review-header card">
+      <view class="review-header-row">
+        <text class="review-title">打打小怪兽</text>
+        <text class="review-progress-text">第 {{currentIndex + 1}} / {{totalDue}} 题</text>
+      </view>
+      <view class="progress-bar">
+        <view class="progress-fill" style="width: {{progress}}%"></view>
+      </view>
+      <view class="review-stats-row">
+        <text class="stat-correct">✅ {{correctCount}}</text>
+        <text class="stat-wrong">❌ {{wrongCount}}</text>
+      </view>
+    </view>
+
+    <!-- 题目区域 -->
+    <view class="quiz-area" wx:if="{{currentQuiz && !showResult}}">
+      <!-- 怪兽图标 + 题目 -->
+      <view class="quiz-monster-row">
+        <text class="monster-icon">{{currentQuiz.monsterIcon}}</text>
+        <text class="quiz-prompt" bindtap="replayPrompt">{{currentQuiz.prompt}}</text>
+      </view>
+      <!-- 逾期提示 -->
+      <text class="overdue-tag" wx:if="{{currentQuiz.overdueDays > 0}}">⚠️ 逾期{{currentQuiz.overdueDays}}天</text>
+      <!-- 选项 -->
+      <view class="quiz-options">
+        <view class="quiz-option {{item.selected ? (item.correct ? 'correct' : 'wrong') : ''}}"
+              wx:for="{{currentQuiz.options}}" wx:key="text"
+              data-index="{{index}}" bindtap="onAnswer">
+          <text class="option-text">{{item.text}}</text>
+        </view>
+      </view>
+    </view>
+
+    <!-- 升级动画 -->
+    <view class="upgrade-overlay" wx:if="{{showUpgrade}}">
+      <view class="upgrade-card">
+        <text class="upgrade-icon">{{upgradeStage.icon}}</text>
+        <text class="upgrade-text">「{{upgradeChar}}」怪兽进化！</text>
+        <text class="upgrade-name">{{upgradeStage.name}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 最终结果 -->
+  <view class="final-result" wx:if="{{state === 'result'}}">
+    <text class="result-icon">{{resultStars >= 2 ? '🎉' : '💪'}}</text>
+    <text class="result-title">{{resultStars >= 2 ? '太棒了！' : '继续加油！'}}</text>
+    <text class="result-stars">⭐⭐⭐ → ⭐⭐⭐</text>
+    <view class="result-score-card card">
+      <text class="score-row">答对 {{correctCount}} / {{totalDue}} 题（正确率{{resultAccuracy}}%）</text>
+      <text class="score-row" wx:if="{{graduatedChars.length > 0}}">🎓 {{graduatedChars.length}}个字毕业啦！</text>
+      <text class="score-stars">获得 {{resultStars}} 颗星星</text>
+    </view>
+    <view class="result-actions">
+      <view class="btn btn-secondary" bindtap="retryReview">再复习一次</view>
+      <view class="btn btn-primary" bindtap="goHome">返回首页</view>
+    </view>
+  </view>
+
+  <view class="safe-bottom"></view>
+</view>

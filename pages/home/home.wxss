@@ -1,0 +1,32 @@
+.home { padding-bottom: 20rpx; }
+.home-header { display: flex; justify-content: space-between; align-items: center; padding: 20rpx 0 20rpx; }
+.header-info { flex: 1; }
+.app-title { font-size: 44rpx; font-weight: bold; color: var(--color-primary); display: block; }
+.app-subtitle { font-size: 24rpx; color: var(--color-text-secondary); display: block; margin-top: 4rpx; }
+.header-actions { display: flex; align-items: center; gap: 16rpx; }
+.help-btn { width: 64rpx; height: 64rpx; border-radius: 50%; background: var(--color-card); display: flex; align-items: center; justify-content: center; font-size: 36rpx; box-shadow: 0 2rpx 8rpx rgba(0,0,0,0.08); }
+.stats-section { margin-bottom: 20rpx; }
+.review-banner { display: flex; align-items: center; padding: 24rpx; margin-bottom: 20rpx; background: linear-gradient(135deg, #FFF3E0, #FFE0B2); border: 2rpx solid #FFCC80; }
+.review-egg { font-size: 56rpx; margin-right: 20rpx; }
+.review-info { flex: 1; display: flex; flex-direction: column; }
+.review-title { font-size: 28rpx; font-weight: bold; color: var(--color-text); }
+.review-desc { font-size: 22rpx; color: var(--color-text-secondary); margin-top: 4rpx; }
+.review-arrow { font-size: 36rpx; color: var(--color-text-secondary); }
+.assess-banner { display: flex; align-items: center; padding: 24rpx; margin-bottom: 20rpx; background: linear-gradient(135deg, #E8F5E9, #C8E6C9); border: 2rpx solid #A5D6A7; }
+.assess-icon { font-size: 56rpx; margin-right: 20rpx; }
+.assess-info { flex: 1; display: flex; flex-direction: column; }
+.assess-title { font-size: 28rpx; font-weight: bold; color: var(--color-text); }
+.assess-desc { font-size: 22rpx; color: var(--color-text-secondary); margin-top: 4rpx; }
+.home-recommend { margin-top: 8rpx; }
+.section-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16rpx; }
+.section-title { font-size: 32rpx; font-weight: bold; color: var(--color-text); }
+.section-more { font-size: 24rpx; color: var(--color-primary); }
+.recommend-desc { font-size: 22rpx; color: var(--color-text-secondary); margin-bottom: 16rpx; display: block; }
+.loading-state { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 80rpx 0; }
+.loading-icon { font-size: 72rpx; animation: searchPulse 1.5s ease-in-out infinite; }
+.loading-text { font-size: 26rpx; color: var(--color-text-secondary); margin-top: 20rpx; }
+@keyframes searchPulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.15); opacity: 0.7; }
+}
+.recommend-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20rpx; }

@@ -1,0 +1,37 @@
+<view class="page-container profile-setup">
+  <view class="setup-header"><text class="setup-title">👋 欢迎来到爱宝贝 AI识字</text><text class="setup-desc">设置宝宝档案，开启识字之旅</text></view>
+
+  <view class="avatar-section card"><text class="section-label">选择头像</text><view class="avatar-grid"><view class="avatar-item {{selectedAvatar === item ? 'selected' : ''}}" wx:for="{{avatarList}}" wx:key="*this" data-avatar="{{item}}" bindtap="selectAvatar"><text class="avatar-emoji">{{item}}</text></view></view></view>
+  <view class="form-section card">
+    <view class="form-field"><text class="form-label">👶 宝宝昵称</text><input class="form-input" placeholder="起个可爱的名字吧" maxlength="10" value="{{nickname}}" bindinput="onNicknameInput" /></view>
+    <view class="form-field"><text class="form-label">🎀 性别</text><view class="gender-selector"><view class="gender-btn {{gender === 'boy' ? 'active boy' : ''}}" data-gender="boy" bindtap="selectGender">👦 男孩</view><view class="gender-btn {{gender === 'girl' ? 'active girl' : ''}}" data-gender="girl" bindtap="selectGender">👧 女孩</view></view></view>
+    <view class="form-field"><text class="form-label">🎂 生日</text><picker mode="date" value="{{birthday}}" end="{{today}}" bindchange="onBirthdayChange"><view class="form-input picker-input">{{birthday || '请选择生日'}}</view></picker></view>
+  </view>
+
+  <!-- TTS语音设置 -->
+  <view class="form-section card">
+    <text class="section-label">🔊 语音设置</text>
+    <view class="form-field">
+      <text class="form-label">声音类型</text>
+      <view class="voice-selector">
+        <view class="voice-btn {{voiceType === item.value ? 'active' : ''}}" wx:for="{{voiceTypes}}" wx:key="value" data-voice="{{item.value}}" bindtap="selectVoiceType">
+          <text class="voice-icon">{{item.icon}}</text>
+          <text class="voice-name">{{item.name}}</text>
+        </view>
+      </view>
+    </view>
+    <view class="form-field">
+      <view class="slider-header"><text class="form-label">语速</text><text class="slider-value">{{ttsSpeed}}</text></view>
+      <slider class="tts-slider" min="-2" max="2" step="0.5" value="{{ttsSpeed}}" activeColor="#FF6B6B" backgroundColor="#F0E8E0" block-size="24" bindchange="onSpeedChange" />
+      <view class="slider-tips"><text class="tip-left">慢 -2</text><text class="tip-right">快 2</text></view>
+    </view>
+    <view class="form-field">
+      <view class="slider-header"><text class="form-label">语调</text><text class="slider-value">{{ttsPitch}}</text></view>
+      <slider class="tts-slider" min="-2" max="2" step="0.5" value="{{ttsPitch}}" activeColor="#FF6B6B" backgroundColor="#F0E8E0" block-size="24" bindchange="onPitchChange" />
+      <view class="slider-tips"><text class="tip-left">低 -2</text><text class="tip-right">高 2</text></view>
+    </view>
+    <view class="btn btn-outline btn-block" bindtap="previewVoice">🎧 试听效果</view>
+  </view>
+
+  <view class="btn btn-primary btn-block" style="margin-top:32rpx;" bindtap="saveProfile">开始学习 ✨</view>
+</view>
